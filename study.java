@@ -1,0 +1,234 @@
+import java.util.Scanner;
+class study {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+//        int a = sc.nextInt();
+//        int b = sc.nextInt();
+//        int c = sc.nextInt();
+//        System.out.println(a + b);
+//        System.out.println(a - b);
+//        System.out.println(a * b);
+//        System.out.println(a / b);
+//        System.out.println(a % b);
+//        if (a % 2 == 0 ) {
+//            System.out.println("even");
+//        }
+//        else {
+//            System.out.println("odd");
+//        }
+//
+//        if (a >= b && a >= c){
+//            System.out.println(a);
+//        } else if (b >= a && b >= c) {
+//            System.out.println(b);
+//        }else {
+//            System.out.println(c);
+//        }
+
+//        int d = sc.nextInt();
+//
+//        if (d % 4 == 0 && d % 100 != 0 || d % 400 == 0){
+//            System.out.println("YES");
+//        }else {
+//            System.out.println("NO");
+//        }
+
+//        if (a > 0  && a % 2 == 0 ) {
+//            System.out.println("Положительное и четное");
+//        }
+//        else if (a < 0 && a % 2 != 0 ){
+//            System.out.println("Отрицательное и нечетное");
+//        }else if ( a > 0 ){
+//            System.out.println("Положительное");
+//        }
+//        else if ( a < 0 ){
+//            System.out.println("Отрицательное");
+//        }
+//        System.out.println("Я начинаю изучать Java!");
+//        int a = 5;
+//        int b = a;
+//        b += 3;
+//
+//        System.out.println(a);
+//        System.out.println(b);
+//        System.out.println(7 / 2);
+//        System.out.println(7 / 2.0);
+
+//        for (int i = 1; i <= 5; i++) {
+//            System.out.println(i);
+//        }
+//        int n = sc.nextInt();
+//        long sum = 0;
+//        for (int i = 0; i < n; i++) {
+//            int x = sc.nextInt();
+//            sum += x;
+//        }
+//        System.out.println(sum);
+//        int x = sc.nextInt();
+//        int count = 0;
+//        while (x > 1) {
+//            x = x / 10;
+//            count++;
+//        }
+//        System.out.println(count);
+//        int x = sc.nextInt();
+//        for (int i = 1; i < x; i++) {
+//            if (i % 3 == 0) {
+//                System.out.println(i);
+//            }
+//        }
+//        int n = sc.nextInt();
+//        for (double i = 1; i <= n; i++){
+//            if (i > 0){
+//                System.out.println(i);
+//            }
+//        }
+//        int n = sc.nextInt();
+//        for (int max = 1; max < n; max++){
+////            max += 1;
+//            System.out.println(max);
+//            }
+//        int number = sc.nextInt();
+//        int count = 0;
+//        for (int i = 0; i < number; i++) {
+//            int x = sc.nextInt();
+//            if (1 <= i && i <= 1000) {
+//                if (i == 0) {
+//                    count += 0;
+//                } else if (-1 >= i && i >= -1000) {
+//                    count += 1;
+//                }
+//                else {
+//                    System.out.println("Takix net");
+
+//                }
+//                System.out.println(i);
+//                System.out.println(count);
+//        int a = sc.nextInt();
+//        int count = 0;
+//        for (int i = 0; i < a; i++){
+//            int x = sc.nextInt();
+//        if (x < 0){
+//            count += 1;
+//        }
+//        }
+//        System.out.println(count);
+//        int n = sc.nextInt();
+//        int max = sc.nextInt();
+//        for (int i = 1; i < n; i++){
+//            int x = sc.nextInt();
+//            if (x >= max){
+//                max = x;
+//            }
+//        }
+//        System.out.println(max);
+
+//        int n = sc.nextInt();
+//        int min = sc.nextInt();
+//        for (int i = 1; i < n; i++){
+//            int x = sc.nextInt();
+//            if (x <= min){
+//                min = x;
+//            }
+//        }
+//        System.out.println(min);
+
+//        int number = sc.nextInt();
+//        int sum = 0;
+//        for (int i = 0; i < number; i++) {
+//            int x = sc.nextInt();
+//            if (1 <= x && x <= 1000) {
+//                sum = sum + x;
+//            } else if (-1 >= x && x >= -1000) {
+//                sum = sum + x;
+//            }
+//        }
+//        System.out.println(sum);
+//        int x = sc.nextInt();
+//        int sum = 0;
+//
+//        while (x > 0) {
+//            int lastDigit = x % 10;
+//            sum += lastDigit;
+//            x = x / 10;
+//        }
+//
+//        System.out.println(sum);
+//        int x = sc.nextInt();
+//        int count = 0;
+//        int sum = 0;
+//        if (x == 0) {
+//            count = 1;
+//        }
+//        while (x > 0) {
+//                int lastDigit = x % 10;
+//                sum += lastDigit;
+//                x = x / 10;
+//                count++;
+//        }
+//        System.out.println(count);
+//        System.out.println(sum);
+//
+
+//        int x = sc.nextInt();
+//        int count = 0;
+//        if (x == 0) {
+//            count = 1;
+//        }
+//        while (x > 0) {
+//            int lastDigit = x % 10;
+//            if ( lastDigit % 2 == 0){
+//                count++;
+//                System.out.print(lastDigit);
+//            }
+//            x = x / 10;
+////            count++;
+//        }
+//
+//       System.out.println(count);
+
+//        int x = sc.nextInt();
+//        int result = 0;
+//        while (x > 0) {
+//            int lastDigit = x % 10;
+//            x = x / 10;
+//            result = result * 10 + lastDigit;
+//
+//        }
+//        System.out.print(result);
+//    int x = sc.nextInt();
+//    int max = 0;
+//    while (x > 0){
+//        int lastDigit = x % 10;
+//        if ( lastDigit > max){
+//            max = lastDigit;
+//        }
+//        x = x / 10;
+//
+//
+//    }
+//        System.out.print(max);
+//    int x = sc.nextInt();
+//    int min = 9;
+//    while (x > 0){
+//        int lastDigit = x % 10;
+//        if ( lastDigit < min){
+//            min = lastDigit;
+//        }
+//        x = x / 10;
+//    }
+//        System.out.print(min);
+
+//    System.out.println(max);
+    }
+
+    }
+
+
+
+
+
+
+
+
+
