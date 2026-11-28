@@ -1,5 +1,5 @@
 import java.util.Scanner;
-class study {
+class forwhile {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 //        int a = sc.nextInt();
@@ -220,9 +220,103 @@ class study {
 //        System.out.print(min);
 
 //    System.out.println(max);
-    }
+//        int x = sc.nextInt();
+//        int max = 0;
+//        int min = 9;
+//        if (x == 0) {
+//            min = 0;
+//        }
+//            while (x > 0){
+//                int lastDigit = x % 10;
+//                if ( lastDigit < min){
+//                    min = lastDigit;
+//                }
+//                    if (lastDigit > max) {
+//                    max = lastDigit;
+//                }
+//                x = x / 10;
+//            }
+//        System.out.println(max);
+//        System.out.println(min);
+//        System.out.println(max - min);
 
-    }
+//        int x = sc.nextInt();
+//        int digit = sc.nextInt(); //число ( искомое )
+//        int count = 0;
+//        if (x == 0 && digit == 0) {
+//            count = 1;
+//        }
+//        while (x > 0){
+//            int new_digit = x % 10;
+//            if (new_digit == digit){
+//                count++;
+//            }
+//            x = x / 10;
+//        }
+//        System.out.println(count);
+//        int x = sc.nextInt();
+//        int sum = 0;
+//        if (x == 0 ){
+//            sum = 0;
+//        }
+//        while (x > 0){
+//            int a = x % 10;
+//            if (a % 2 == 0){
+//                sum = sum + a;
+//            }
+//            x = x / 10;
+//        }
+//        System.out.println(sum);
+//        int n = sc.nextInt();
+//        int count = 0;
+//        for (int i = 1; i <= n; i++){
+//            count++;
+////            System.out.println(count);
+//            if (n % i == 0){
+//                System.out.println(i);
+//            }
+//        }
+//        int n = sc.nextInt();
+//        int count = 0;
+//        for (int i = 1; i <= n; i++){
+//            if (n % i == 0){
+//                count++;
+//            }
+//        }
+//        System.out.println(count);
+//        int n = sc.nextInt();
+//        int count = 0;
+//        for (int i = 1; i <= n; i++) {
+//            if (n % i == 0) {
+//                count++;
+//            }
+//        }
+//                if (count == 2) {
+//                    System.out.println("YES");
+//                } else {
+//                    System.out.println("NO");
+//                }
+//        int n = sc.nextInt();
+//        for (int b = 2; b <= n; b++) {
+//            int count = 0;
+//            for (int i = 1; i <= b; i++) {
+//                if (b % i == 0) {
+//                    count++;
+//                }
+//            }
+//                if (count == 2) {
+//                    System.out.println(b);
+//                    }
+//                    }
+                }
+            }
+
+
+
+
+
+
+
 
 
 
