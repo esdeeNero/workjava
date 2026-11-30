@@ -10,7 +10,7 @@
 - [x] 2. for, while, границы и вложенные циклы / Loops, boundaries and nesting.
 - [x] 3. Суммы, счётчики, минимум/максимум, цифры и делители / Sums, counters, extrema, digits and divisors.
 - [x] 4. break, continue, boolean found, серии чисел / Loop control, found flags and streaks.
-- [ ] 5. Массивы: создание, индексы, ввод, обход, поиск, разворот / Arrays: creation, indexing, input, traversal, search, reversal. **Следующий этап / Next.**
+- [ ] 5. Массивы: создание, индексы, ввод, обход, поиск, разворот / Arrays: creation, indexing, input, traversal, search, reversal. **В процессе: создание, ввод, вывод, +1 и обратный обход отработаны; дальше — замена отрицательных нулями. / In progress: creation, input, output, increment and reverse traversal practiced; next: replace negatives with zeros.**
 - [ ] 6. Строки и методы: символы, параметры, return / Strings and methods: characters, parameters, return.
 - [ ] 7. Алгоритмы: сложность, сортировки, бинарный поиск, задачи на массивы и строки / Complexity, sorting, binary search and practice.
 - [ ] 8. ООП: классы, объекты, конструкторы, инкапсуляция, интерфейсы / OOP fundamentals.

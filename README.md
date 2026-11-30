@@ -4,11 +4,12 @@
 
 ## Сейчас / Current status
 
-**30 ноября 2026: базовый блок циклов завершён. Следующая тема — массивы.**
+**30 ноября 2026: циклы завершены, изучаем массивы. Следующее задание — заменить отрицательные элементы нулями.**
 
-**November 30, 2026: basic loops completed. Next: arrays.**
+**November 30, 2026: loops completed; arrays in progress. Next: replace negative elements with zeros.**
 
-- [Решения / Exercises](forwhilebreakcont.java)
+- [Циклы / Loops](forwhilebreakcont.java)
+- [Массивы / Arrays](arrays.java)
 - [План обучения / Roadmap](PLAN.md)
 - [Журнал прогресса / Progress log](PROGRESS.md)
 
@@ -23,3 +24,13 @@ java forwhilebreakcont.java
 Сейчас активна таблица умножения: введите n от 1 до 10. Остальные упражнения закомментированы. Для запуска другого упражнения закомментируйте текущий блок внутри main и раскомментируйте выбранный. / The active exercise prints a multiplication table; enter n from 1 to 10. Other exercises are commented out. Enable one block at a time inside main.
 
 Промежуточные попытки сохранены как история обучения, а не как образцы идеального кода. / Intermediate attempts document learning and are not reference solutions.
+
+## Массивы / Arrays
+
+В `arrays.java` сохранены создание и вывод массива, увеличение элементов на 1, обратный вывод и незаконченная попытка замены отрицательных нулями. Все блоки сейчас закомментированы. / Array creation, printing, incrementing, reverse output and an unfinished negative-to-zero replacement attempt are preserved. All exercise blocks are currently commented out.
+
+```sh
+java arrays.java
+```
+
+Для текущей формы `void main()` используй установленный JDK 27; перед запуском включи один блок упражнения. / Use the installed JDK 27 for the current compact `void main()` form; enable one exercise block before running.
