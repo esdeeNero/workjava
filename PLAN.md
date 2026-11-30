@@ -1,0 +1,50 @@
+# План обучения / Learning roadmap
+
+Обновлено / Updated: 2026-11-30.
+
+Цель: подготовиться к отбору на Java-стажировку Т‑Банка. Выполненный пункт означает, что тема отработана на базовых упражнениях, а не освоена безошибочно. / Goal: prepare for a Java internship selection. Completed items indicate basic practice, not mastery.
+
+## Порядок тем / Topic sequence
+
+- [x] 1. Ввод, переменные, арифметика, условия / Input, variables, arithmetic, conditions.
+- [x] 2. for, while, границы и вложенные циклы / Loops, boundaries and nesting.
+- [x] 3. Суммы, счётчики, минимум/максимум, цифры и делители / Sums, counters, extrema, digits and divisors.
+- [x] 4. break, continue, boolean found, серии чисел / Loop control, found flags and streaks.
+- [ ] 5. Массивы: создание, индексы, ввод, обход, поиск, разворот / Arrays: creation, indexing, input, traversal, search, reversal. **Следующий этап / Next.**
+- [ ] 6. Строки и методы: символы, параметры, return / Strings and methods: characters, parameters, return.
+- [ ] 7. Алгоритмы: сложность, сортировки, бинарный поиск, задачи на массивы и строки / Complexity, sorting, binary search and practice.
+- [ ] 8. ООП: классы, объекты, конструкторы, инкапсуляция, интерфейсы / OOP fundamentals.
+- [ ] 9. Java Core: исключения, сравнение объектов, equals/hashCode, generics / Exceptions, object equality and generics.
+- [ ] 10. Коллекции: ArrayList, HashSet, HashMap / Collections.
+- [ ] 11. Stream API: filter, map, сбор результатов / Stream processing.
+- [ ] 12. SQL: SELECT, фильтры, агрегаты, GROUP BY, JOIN, подзапросы / SQL fundamentals. Изучаем параллельно после базовых тем / Study alongside later Java topics.
+- [ ] 13. Git, HTTP и основы Spring; понимание учебного проекта / Git, HTTP, basic Spring and project understanding.
+- [ ] 14. Задачи с таймером, тесты Java, чтение кода и пробные интервью / Timed practice, Java quizzes, code reading and mock interviews.
+
+## Как занимаемся / Learning format
+
+Короткое объяснение → пример и трассировка → самостоятельная попытка → подсказка без готового решения → разбор ошибок → повторение новой задачей. / Short explanation → example and trace → independent attempt → hints → review → transfer to another problem.
+
+Учитываем крайние случаи: ноль, отрицательные, равные значения, один элемент, отсутствие подходящего ответа. Если непонятна конкретная тема, добавляем точечную практику. / Test edge cases and add targeted practice when needed.
+
+## Сроки / Dates
+
+По информации пользователя из личного кабинета, набор 2027 года, московское время. / User-provided selection schedule, 2027, Moscow time.
+
+- Программирование / Programming: 25 января 11:00 — 31 января 23:59.
+- Проверка первого этапа / First-stage review: до 1 февраля 19:00.
+- Основы языка / Language test: 2 февраля 00:00 — 4 февраля 23:59, только после прохождения первого этапа / only after passing stage one.
+- Результаты / Results: до 19 марта 19:00; интервью и обратная связь возможны раньше / interviews and feedback may arrive earlier.
+
+До конца декабря — основа Java и структуры данных; январь — дальнейшее изучение, SQL и рост доли тренировочных испытаний. Это ориентир, корректируем по решениям. / Target: language fundamentals and basic data structures in December; further learning, SQL and more timed practice in January. Adjust based on performance.
+
+Срок доступности экзамена не равен длительности попытки: правила проверяем на карточке экзамена. Анкету готовим заранее. / Check attempt duration on the exam card and prepare the application early.
+
+## Источники / Sources
+
+- [Java-стажировка / Internship](https://education.tbank-online.com/start/java/)
+- [Официальные материалы / Official materials](https://education.tbank.ru/study/conspectus/)
+- [Java-интервью: ориентир, не точный формат стажировки / General interview guide](https://www.tbank.ru/career/it/interview/java/)
+- [Дополнительное видео преимущественно о middle-интервью / Supplementary middle-level interview video](https://www.youtube.com/watch?v=X7Nc1hdcHB8)
+
+Kafka, Kubernetes, глубокая JVM и системный дизайн не являются ближайшим приоритетом. / Advanced infrastructure and system design are deferred.

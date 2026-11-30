@@ -1,15 +1,25 @@
-# Java: учебная практика / Learning exercises
+# Java: путь к стажировке / Internship preparation
 
-## Русский
-Решения находятся в `forwhile.java`. Пройдено: ввод данных, условия, циклы for/while, сумма и количество чисел, минимум и максимум, обработка цифр, поиск и подсчёт делителей, проверка простоты и вывод простых чисел через вложенные циклы.
+Учебный репозиторий подготовки к Java-отбору Т‑Банка. Здесь сохраняются собственные решения, промежуточные попытки и план занятий. / A learning repository with exercises, intermediate attempts and a study roadmap.
 
-Задачи сохранены как история обучения, включая промежуточные попытки. Сейчас блоки решений закомментированы: для запуска нужно раскомментировать один выбранный блок внутри main. Код сохранён без исправления учебных попыток.
+## Сейчас / Current status
 
-Следующее задание: прямоугольник из звёздочек с помощью двух циклов (ещё не решено).
+**30 ноября 2026: базовый блок циклов завершён. Следующая тема — массивы.**
 
-## English
-Exercises are in `forwhile.java`. Covered: input, conditions, for/while loops, sums and counters, minimum and maximum, digit processing, finding and counting divisors, primality checks, and listing prime numbers with nested loops.
+**November 30, 2026: basic loops completed. Next: arrays.**
 
-Solutions include intermediate learning attempts. Exercise blocks are currently commented out: uncomment one chosen block inside main before running. Learning attempts are preserved without corrections.
+- [Решения / Exercises](forwhilebreakcont.java)
+- [План обучения / Roadmap](PLAN.md)
+- [Журнал прогресса / Progress log](PROGRESS.md)
 
-Next exercise: print a rectangle of stars using nested loops (not completed yet).
+## Запуск / Run
+
+Нужен установленный JDK. / Requires an installed JDK.
+
+```sh
+java forwhilebreakcont.java
+```
+
+Сейчас активна таблица умножения: введите n от 1 до 10. Остальные упражнения закомментированы. Для запуска другого упражнения закомментируйте текущий блок внутри main и раскомментируйте выбранный. / The active exercise prints a multiplication table; enter n from 1 to 10. Other exercises are commented out. Enable one block at a time inside main.
+
+Промежуточные попытки сохранены как история обучения, а не как образцы идеального кода. / Intermediate attempts document learning and are not reference solutions.
