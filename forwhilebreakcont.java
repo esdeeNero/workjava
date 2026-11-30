@@ -1,5 +1,5 @@
 import java.util.Scanner;
-class forwhile {
+class forwhilebreakcont {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 //        int a = sc.nextInt();
@@ -308,7 +308,144 @@ class forwhile {
 //                    System.out.println(b);
 //                    }
 //                    }
-                }
+//                    }
+
+//        int rows = sc.nextInt();
+//        int columns = sc.nextInt();
+//        for (int i = 0; i < rows; i++) {
+//            for (int d = 0; d < columns; d++) {
+//                System.out.print("*");
+//            }
+//            System.out.println();
+//        }
+
+//        int rows = sc.nextInt();
+//        for (int i = 1; i <= rows; i++){
+//            for (int d = 0; d < i; d++){
+//                System.out.print("*");
+//            }
+//            System.out.println();
+//
+//        }
+//        int rows = sc.nextInt();
+//        for (int i = rows; i >= 1; i--){
+//            for ( int d = 0; d < i; d++){
+//                System.out.print("*");
+//            }
+//            System.out.println();
+//        }
+
+//        int sum = 0;
+//        while (true) {
+//            int x = sc.nextInt();
+//            if (x < 0){
+//                break;
+//            }
+//            else {
+//                sum = x + sum;
+//            }
+//        }
+//System.out.println(sum);
+//        int n = sc.nextInt();
+//        for (int i = 0; i < n; i++)
+//        {
+//            int x = sc.nextInt();
+//            if (x % 7 == 0){
+//                System.out.println(x);
+//                break;
+//            }
+
+//        }
+//        int n = sc.nextInt();
+//        int sum = 0;
+//        for (int i = 0; i < n; i++){
+//            int x = sc.nextInt();
+//            if (x < 0){
+//                continue;
+//            }
+//            sum = x + sum;
+//        }
+//        System.out.println(sum);
+//        int n = sc.nextInt(); //кол-во положительный
+//        int sum = 0; // сумма положительных
+//        int count = 0;
+//        for (int i = 0; i < n; i++){
+//            int x = sc.nextInt();
+//            if (x < 0){
+//                continue;
+//            }
+//            if (x > 0){
+//                count++;
+//                sum = x + sum;
+//            }
+//        }
+//        System.out.println(count);
+//        System.out.println(sum);
+
+//        int n = sc.nextInt(); //кол-во положительный
+//        int max = 0;
+//        boolean found = false;
+//        for (int i = 0; i < n; i++){
+//            int x = sc.nextInt();
+//            if (x % 2 !=0 ){
+//                continue;
+//            }
+//            if (found == false){
+//                max = x;
+//                found = true;
+//            } else if (x > max) {
+//                max = x;
+//            }
+//        }
+//        if (found == true){
+//            System.out.println(max);
+//        }else {
+//            System.out.println("NO");
+//        }
+
+//        int n = sc.nextInt(); //кол-во положительный
+//        int min = 0;
+//        boolean found = false;
+//        for (int i = 0; i < n; i++){
+//            int x = sc.nextInt();
+//            if (x <= 0 ){
+//                continue;
+//            }
+//            if (found == false){
+//                min = x;
+//                found = true;
+//            } else if (x < min) {
+//                min = x;
+//            }
+//        }
+//        if (found == true){
+//            System.out.println(min);
+//        }else {
+//            System.out.println("NO");
+//        }
+//        int n = sc.nextInt();
+//        int current = 0; //текущ
+//        int best = 0; // лучшая/
+//        for ( int i = 0; i < n; i++){
+//            int x = sc.nextInt();
+//            if (x > 0 && x != 0){
+//                current++;
+//            }else {
+//                current = 0;
+//            } if (current > best){
+//                best = current;
+//            }
+//        }
+//        System.out.println(best);
+        int n = sc.nextInt();
+        for (int i = 1; i <= n; i++){
+            for (int d = 1; d <= n; d++){
+                System.out.print((i * d) + " ");
+            }
+            System.out.println();
+        }
+    }
+
             }
 
 
