@@ -43,3 +43,15 @@
 Дальше: сравнивать numbers[d], сначала найти оба индекса без изменения массива. Вывести индексы для проверки. Потом отдельно добавить обмен через temp. Готовый код заранее не давать — сначала подсказка. / Next: compare values, find both indexes without modifying the array, check indexes, then add a separate swap. Prefer hints over full solutions.
 
 Задания подписаны комментариями простым языком; старые попытки не исправлялись. / Exercises now have plain-language labels; attempts were preserved.
+
+## 2026-12-01 — Базовые массивы завершены / Basic arrays completed
+
+Обмен минимума и максимума, разворот массива, подсчёт равных соседей, проверка неубывания и расходы выше лимита. / Practiced extrema swaps, in-place reversal, equal neighbors, nondecreasing order and expenses above a limit.
+
+В последней задаче исправлен порядок ввода: n → расходы → limit. / Corrected input order in the final exercise: n → expenses → limit.
+
+Второе различное максимальное пропущено по просьбе ученика; задача про среднее заменена самостоятельной про лимит. / Second distinct maximum was skipped at the learner's request; the average exercise was replaced by the limit exercise.
+
+Это завершение базового блока, не обещание полного освоения. Продолжаем закреплять порядок ввода, границы циклов и размещение действий. / Basic coverage completed; input order, loop bounds and statement placement still need reinforcement.
+
+Дальше — строки и методы. Предыдущая запись о незавершённом обмене больше не актуальна. / Next: strings and methods. The earlier unfinished-swap checkpoint is superseded.

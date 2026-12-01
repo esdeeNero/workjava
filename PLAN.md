@@ -10,8 +10,8 @@
 - [x] 2. for, while, границы и вложенные циклы / Loops, boundaries and nesting.
 - [x] 3. Суммы, счётчики, минимум/максимум, цифры и делители / Sums, counters, extrema, digits and divisors.
 - [x] 4. break, continue, boolean found, серии чисел / Loop control, found flags and streaks.
-- [ ] 5. Массивы: создание, индексы, ввод, обход, поиск, разворот / Arrays: creation, indexing, input, traversal, search, reversal. **В процессе: создание, ввод, вывод, +1 и обратный обход отработаны; дальше — найти индексы минимума/максимума и обменять значения. / In progress: creation, input, output, increment and reverse traversal practiced; next: find minimum/maximum indexes and swap their values.**
-- [ ] 6. Строки и методы: символы, параметры, return / Strings and methods: characters, parameters, return.
+- [x] 5. Базовые массивы: ввод, вывод, изменение, поиск индексов, обмен, разворот и соседи / Basic arrays completed: input, output, mutation, index search, swaps, reversal and neighbors.
+- [ ] 6. Строки и методы: символы, параметры, return / Strings and methods: characters, parameters, return. **Следующий этап / Next.**
 - [ ] 7. Алгоритмы: сложность, сортировки, бинарный поиск, задачи на массивы и строки / Complexity, sorting, binary search and practice.
 - [ ] 8. ООП: классы, объекты, конструкторы, инкапсуляция, интерфейсы / OOP fundamentals.
 - [ ] 9. Java Core: исключения, сравнение объектов, equals/hashCode, generics / Exceptions, object equality and generics.

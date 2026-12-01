@@ -4,9 +4,9 @@
 
 ## Сейчас / Current status
 
-**1 декабря 2026: циклы завершены, изучаем массивы. Текущая задача — обмен минимума и максимума, пока не закончена.**
+**1 декабря 2026: базовый блок массивов завершён. Дальше — строки и методы.**
 
-**December 1, 2026: loops completed; arrays in progress. Current: swap minimum and maximum, not completed yet.**
+**December 1, 2026: basic arrays completed. Next: strings and methods.**
 
 - [Циклы / Loops](forwhilebreakcont.java)
 - [Массивы / Arrays](arrays.java)
@@ -27,10 +27,10 @@ java forwhilebreakcont.java
 
 ## Массивы / Arrays
 
-В `arrays.java` сохранены создание и вывод массива, увеличение элементов на 1, обратный вывод и незаконченная попытка замены отрицательных нулями. Сейчас активна незаконченная попытка обмена минимума и максимума; она пока выдаёт неверный результат. / Array creation, printing, incrementing, reverse output and an unfinished negative-to-zero replacement attempt are preserved. The unfinished minimum/maximum swap attempt is active and currently produces incorrect results.
+В `arrays.java` сохранены упражнения по массивам. Сейчас активна задача про расходы: введите n, затем n расходов, затем лимит. Вывод — количество дней выше лимита и сумма расходов за эти дни. / Array exercises are in `arrays.java`. The active exercise reads n, n daily expenses and a limit, then prints the count and total of expenses strictly above the limit.
 
 ```sh
 java arrays.java
 ```
 
-Для текущей формы `void main()` используй установленный JDK 27; перед запуском включи один блок упражнения. / Use the installed JDK 27 for the current compact `void main()` form; enable one exercise block before running.
+Для текущей формы `void main()` используем установленный JDK 27. Остальные блоки закомментированы. / Uses the installed JDK 27 for compact `void main()`. Other exercise blocks are commented out.
