@@ -4,9 +4,9 @@
 
 ## Сейчас / Current status
 
-**30 ноября 2026: циклы завершены, изучаем массивы. Следующее задание — заменить отрицательные элементы нулями.**
+**1 декабря 2026: циклы завершены, изучаем массивы. Текущая задача — обмен минимума и максимума, пока не закончена.**
 
-**November 30, 2026: loops completed; arrays in progress. Next: replace negative elements with zeros.**
+**December 1, 2026: loops completed; arrays in progress. Current: swap minimum and maximum, not completed yet.**
 
 - [Циклы / Loops](forwhilebreakcont.java)
 - [Массивы / Arrays](arrays.java)
@@ -27,7 +27,7 @@ java forwhilebreakcont.java
 
 ## Массивы / Arrays
 
-В `arrays.java` сохранены создание и вывод массива, увеличение элементов на 1, обратный вывод и незаконченная попытка замены отрицательных нулями. Все блоки сейчас закомментированы. / Array creation, printing, incrementing, reverse output and an unfinished negative-to-zero replacement attempt are preserved. All exercise blocks are currently commented out.
+В `arrays.java` сохранены создание и вывод массива, увеличение элементов на 1, обратный вывод и незаконченная попытка замены отрицательных нулями. Сейчас активна незаконченная попытка обмена минимума и максимума; она пока выдаёт неверный результат. / Array creation, printing, incrementing, reverse output and an unfinished negative-to-zero replacement attempt are preserved. The unfinished minimum/maximum swap attempt is active and currently produces incorrect results.
 
 ```sh
 java arrays.java

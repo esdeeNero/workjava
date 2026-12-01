@@ -31,3 +31,15 @@
 **Остановились: замена отрицательных элементов нулями. Задача ещё не решена; незаконченная попытка сохранена в arrays.java.** / **Paused at replacing negative elements with zeros. Not completed; the unfinished attempt is preserved in arrays.java.**
 
 На следующем занятии: закончить эту задачу, затем продолжить упражнения по массивам. / Next session: finish this exercise, then continue array practice.
+
+## 2026-12-01 — Массивы, продолжаем / Arrays continued
+
+Готово: замена отрицательных нулями; индекс первого и последнего отрицательного; индекс первого максимума; обмен первого и последнего через temp. / Completed: replacing negatives, finding first/last negative indexes, first maximum index and swapping endpoints.
+
+Разобрали: индекс — номер ячейки, numbers[index] — значение; temp хранит копию; ввод сначала заканчиваем, потом обрабатываем массив. / Reviewed indexes vs values, temporary copies and input/processing order.
+
+**Пауза: обмен минимума и максимума. В arrays.java сохранена незаконченная попытка, не готовое решение.** / **Paused: swapping minimum and maximum. The active attempt is unfinished.**
+
+Дальше: сравнивать numbers[d], сначала найти оба индекса без изменения массива. Вывести индексы для проверки. Потом отдельно добавить обмен через temp. Готовый код заранее не давать — сначала подсказка. / Next: compare values, find both indexes without modifying the array, check indexes, then add a separate swap. Prefer hints over full solutions.
+
+Задания подписаны комментариями простым языком; старые попытки не исправлялись. / Exercises now have plain-language labels; attempts were preserved.
