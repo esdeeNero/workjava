@@ -118,23 +118,105 @@ void main() {
 //
 //    System.out.println(Arrays.toString(numbers));
 
-    // обмен минимума и максимума, пока не доделал
+    // обмен минимума и максимума
+//    int n = sc.nextInt();
+//    int[] numbers = new int[n];
+//    int max_index = 0;
+//    int min_index = 0;
+//    for(int i = 0; i < n; i++) {
+//        numbers[i] = sc.nextInt();
+//    }
+//    for (int d = 1; d < n; d++){
+//        if (numbers[d] < numbers[min_index]) {
+//            min_index = d;
+//        }
+//        if (numbers[d] > numbers[max_index]) {
+//            max_index = d;
+//        }
+//    }
+//    int temp = numbers[min_index];
+//    numbers[min_index] = numbers[max_index];
+//    numbers[max_index] = temp;
+//
+////    System.out.println(min_index);
+////    System.out.println(numbers[min_index]);
+//    System.out.println(Arrays.toString(numbers));
+//
+    // разворот массива
+//    int n = sc.nextInt();
+//    int[] numbers = new int [n];
+//    for (int i = 0; i < n; i++) {
+//        numbers[i] = sc.nextInt();
+//    }
+//    for (int d = 0; d < n / 2; d++) {
+//       int new_i =  numbers[d];
+//       numbers[d] = numbers[n - 1 - d];
+//       numbers[n-1-d] = new_i;
+//    }
+////    int start = numbers[0];
+////    numbers[0] = numbers[n - 1];
+////    numbers[n - 1] = start;
+//
+//    System.out.println(Arrays.toString(numbers));
+
+    // количество равных соседних пар
+//    int n = sc.nextInt();
+//    int[] numbers = new int[n];
+//    for (int i = 0; i < n; i++){
+//        numbers[i] = sc.nextInt();
+//    }
+//    int count = 0;
+//    for (int d = 0; d < n - 1; d++) {
+//        if (numbers[d] == numbers[d + 1]) {
+//            count++;
+//        }
+//    }
+//    System.out.println(Arrays.toString(numbers));
+//    System.out.println(count);
+
+    // проверка порядка по неубыванию
+//    int n = sc.nextInt();
+//    int[] numbers = new int[n];
+//    boolean sorted = true;
+//    for (int i = 0; i < n; i++){
+//        numbers[i] = sc.nextInt();
+//    }
+//    for(int b = 0; b < n - 1; b++) {
+//        if (numbers[b] > numbers[b + 1]) {
+//            sorted = false;
+//            break;
+//        }
+//    }
+//        if (sorted == false){
+//            System.out.println("NO");
+//        }else {
+//            System.out.println("YES");
+//        }
+
+    // расходы выше лимита: количество дней и сумма
     int n = sc.nextInt();
     int[] numbers = new int[n];
-    int max_index = 0;
-    int min_index = 0;
-    for(int i = 0; i < n; i++) {
+//    boolean sorted = true;
+    int count = 0;
+    int sum = 0;
+    for (int i = 0; i < n; i++){
         numbers[i] = sc.nextInt();
     }
-    for (int d = 1; d < n; d++){
-        if (d < numbers[min_index]){
-            min_index = d;
-        } if (d > numbers[max_index]){
-            max_index = d;
+    int limit = sc.nextInt();
+    for(int b = 0; b < n; b++) {
+        if (numbers[b] > limit) {
+            count++;
+            sum = numbers[b] + sum;
+//            sorted = false;
         }
-        numbers[min_index] = numbers[max_index];
-        numbers[max_index] = min_index;
     }
+    System.out.println(count);
+    System.out.println(sum);
+//    if (sorted == false){
+//        System.out.println(count);
+//        System.out.println(sum);
+//    }else {
+//        System.out.println(0);
+//        System.out.println(0);
 
-    System.out.println(Arrays.toString(numbers));
 }
