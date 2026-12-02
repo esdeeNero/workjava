@@ -4,9 +4,9 @@
 
 ## Сейчас / Current status
 
-**2 декабря 2026: изучаем строки. Следующая задача — количество соседних одинаковых символов.**
+**2 декабря 2026: изучаем строки. Следующая задача — количество несовпадающих симметричных пар.**
 
-**December 2, 2026: strings in progress. Next: count equal adjacent characters.**
+**December 2, 2026: strings in progress. Next: count mismatching symmetric pairs.**
 
 - [Циклы / Loops](forwhilebreakcont.java)
 - [Массивы / Arrays](arrays.java)
@@ -38,7 +38,7 @@ java arrays.java
 
 ## Строки / Strings
 
-`string.java`: сейчас активно количество гласных a, e, i, o, u в одном слове из маленьких английских букв. / Active exercise: count vowels in one lowercase English word.
+`string.java`: сейчас активна самая длинная серия одинаковых символов. Ввод — одно непустое слово из маленьких английских букв, вывод — длина серии. / Active exercise: longest equal-character streak in a nonempty lowercase English word.
 
 ```sh
 java string.java

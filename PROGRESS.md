@@ -65,3 +65,15 @@
 Дальше: количество соседних одинаковых символов. Задача ещё не решена. Методы впереди. / Next: count equal adjacent characters; not completed. Methods remain ahead.
 
 Подписи заданий — короткие строки через //. Подсказки без готового решения, если его не просили. / Short comment labels and hints without unsolicited solutions.
+
+## 2026-12-02 — Строки, продолжение / Strings continued
+
+Готово: равные соседи, индекс первой a, replace, equals, startsWith, contains, substring, удаление краёв слова, equalsIgnoreCase, самая длинная серия одинаковых символов. / Completed adjacent-pair counting, first-a index, basic String methods, slicing and longest equal-character streak.
+
+Закреплять: индекс и символ — разные вещи; следующий индекс i + 1; границы substring; при разрыве серии сбрасываем current и обновляем best внутри цикла. / Reinforce indexes vs characters, neighbor bounds, substring boundaries and streak bookkeeping.
+
+**Пауза: последняя проверочная по строкам — количество несовпадающих симметричных пар. Ещё не решена.** / **Paused before the final strings exercise: count mismatching symmetric pairs. Not solved yet.**
+
+Условие: непустое слово из маленьких английских букв, длина 1–100. Сравнить первую букву с последней и так до середины; каждую пару считать один раз. Примеры: abba → 0, abca → 1, abcd → 2, a → 0. / Compare mirrored characters, counting each pair once; ignore the center character.
+
+После проверки — собственные методы и позже консольный трекер расходов. На прямые вопросы отвечать кратко, не выдавать готовый код без просьбы. / Next: custom methods, then a console expense tracker. Keep hints focused; no unsolicited solutions.
