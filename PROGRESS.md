@@ -55,3 +55,13 @@
 Это завершение базового блока, не обещание полного освоения. Продолжаем закреплять порядок ввода, границы циклов и размещение действий. / Basic coverage completed; input order, loop bounds and statement placement still need reinforcement.
 
 Дальше — строки и методы. Предыдущая запись о незавершённом обмене больше не актуальна. / Next: strings and methods. The earlier unfinished-swap checkpoint is superseded.
+
+## 2026-12-02 — Строки / Strings
+
+Пройдено: length(), charAt(), первый/последний символ, обход строки, подсчёт a, обратный вывод, палиндром и количество гласных. / Practiced length, character access, traversal, counting, reverse output, palindrome and vowels.
+
+Закреплять границы обратного цикла и меняющиеся индексы сравниваемых символов. / Reinforce reverse-loop bounds and moving character indexes.
+
+Дальше: количество соседних одинаковых символов. Задача ещё не решена. Методы впереди. / Next: count equal adjacent characters; not completed. Methods remain ahead.
+
+Подписи заданий — короткие строки через //. Подсказки без готового решения, если его не просили. / Short comment labels and hints without unsolicited solutions.

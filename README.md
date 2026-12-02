@@ -4,12 +4,13 @@
 
 ## Сейчас / Current status
 
-**1 декабря 2026: базовый блок массивов завершён. Дальше — строки и методы.**
+**2 декабря 2026: изучаем строки. Следующая задача — количество соседних одинаковых символов.**
 
-**December 1, 2026: basic arrays completed. Next: strings and methods.**
+**December 2, 2026: strings in progress. Next: count equal adjacent characters.**
 
 - [Циклы / Loops](forwhilebreakcont.java)
 - [Массивы / Arrays](arrays.java)
+- [Строки / Strings](string.java)
 - [План обучения / Roadmap](PLAN.md)
 - [Журнал прогресса / Progress log](PROGRESS.md)
 
@@ -34,3 +35,11 @@ java arrays.java
 ```
 
 Для текущей формы `void main()` используем установленный JDK 27. Остальные блоки закомментированы. / Uses the installed JDK 27 for compact `void main()`. Other exercise blocks are commented out.
+
+## Строки / Strings
+
+`string.java`: сейчас активно количество гласных a, e, i, o, u в одном слове из маленьких английских букв. / Active exercise: count vowels in one lowercase English word.
+
+```sh
+java string.java
+```
