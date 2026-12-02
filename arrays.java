@@ -210,8 +210,9 @@ void main() {
 //            sorted = false;
         }
     }
-    System.out.println(count);
-    System.out.println(sum);
+    System.out.print(count);
+    System.out.println();
+    System.out.print(sum);
 //    if (sorted == false){
 //        System.out.println(count);
 //        System.out.println(sum);
