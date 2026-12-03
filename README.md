@@ -4,9 +4,9 @@
 
 ## Сейчас / Current status
 
-**3 декабря 2026: базовые строки завершены, начали методы. Следующая задача — isEven.**
+**3 декабря 2026: базовые строки завершены, начали методы. Следующая задача — countEven с вызовом isEven.**
 
-**December 3, 2026: basic strings completed; methods started. Next: isEven.**
+**December 3, 2026: basic strings completed; methods started. Next: countEven calling isEven.**
 
 - [Циклы / Loops](forwhilebreakcont.java)
 - [Массивы / Arrays](arrays.java)
@@ -47,10 +47,10 @@ java string.java
 
 ## Методы / Methods
 
-`func.java`: multiply возвращает произведение (закомментирован), max возвращает максимум. Сейчас main вызывает max(3, 8). / multiply returns a product (commented out); max returns a maximum. The active main calls max(3, 8).
+`func.java`: сохранены упражнения на параметры, return, строки и массивы. Все блоки сейчас закомментированы, main пустой. Для запуска включи нужный метод и его вызов. / Method exercises are preserved; all blocks are currently commented out and main is empty. Enable the chosen method and its call to run it.
 
 ```sh
 java func.java
 ```
 
-Следующая задача: boolean isEven(int number), возвращает чётность, без печати внутри метода. Пока не решена. / Next: boolean isEven(int number), returning parity without printing. Not solved yet.
+Следующая задача: countEven принимает массив, считает чётные через вызов isEven и возвращает количество. Пока не решена. / Next: countEven counts even array elements by calling isEven; not implemented yet.

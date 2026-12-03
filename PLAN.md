@@ -11,7 +11,7 @@
 - [x] 3. Суммы, счётчики, минимум/максимум, цифры и делители / Sums, counters, extrema, digits and divisors.
 - [x] 4. break, continue, boolean found, серии чисел / Loop control, found flags and streaks.
 - [x] 5. Базовые массивы: ввод, вывод, изменение, поиск индексов, обмен, разворот и соседи / Basic arrays completed: input, output, mutation, index search, swaps, reversal and neighbors.
-- [ ] 6. Строки и методы: символы, параметры, return / Strings and methods: characters, parameters, return. **Базовые строки завершены. Методы: объявление, параметры, return, multiply и max; дальше — isEven. / Basic strings completed. Methods started: declarations, parameters, return, multiply and max; next: isEven.**
+- [ ] 6. Строки и методы: символы, параметры, return / Strings and methods: characters, parameters, return. **Базовые строки завершены. Методы: параметры, boolean, строки, массивы и ранний return отработаны; дальше — countEven с вызовом isEven, затем самостоятельная проверка. / Basic strings completed. Methods: parameters, booleans, strings, arrays and early return practiced; next: countEven calling isEven, then independent practice.**
 - [ ] 7. Алгоритмы: сложность, сортировки, бинарный поиск, задачи на массивы и строки / Complexity, sorting, binary search and practice.
 - [ ] 8. ООП: классы, объекты, конструкторы, инкапсуляция, интерфейсы / OOP fundamentals.
 - [ ] 9. Java Core: исключения, сравнение объектов, equals/hashCode, generics / Exceptions, object equality and generics.

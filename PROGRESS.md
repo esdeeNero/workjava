@@ -87,3 +87,13 @@
 Дальше: isEven, возвращающий boolean. Проверки: 6 → true, 7 → false, 0 → true, -4 → true. Решение ещё не написано. / Next: isEven returning boolean; not implemented yet.
 
 Можно присылать только активные фрагменты кода. Не считать отсутствующие скобки в отрывке ошибкой без уточнения контекста. / Active snippets are sufficient; clarify context before treating omitted braces as errors.
+
+## 2026-12-03 — Методы, продолжение / Methods continued
+
+Решены isEven, sumDigit, countLetter, sumArray, countPositive, containsNumber, палиндром через флаг и ранний return, firstNegativeIndex и isSorted. / Completed parity, digit sum, character count, array sum, positive count, membership, palindrome, first negative index and sorted-order checks.
+
+Закреплять: локальный накопитель внутри метода; тип возвращаемого значения; индекс и элемент; ранний return только когда решение уже известно; успешный итог проверки всех пар — после цикла. / Reinforce local accumulators, return types, indexes vs values and early-return placement.
+
+**Дальше: countEven(int[] a), внутри вызвать isEven для каждого элемента. Ещё не решено.** Примеры: {3,-2,7,0,4} → 3; {1,3,5} → 0; {} → 0. / **Next: countEven calling isEven for each array element; not implemented.**
+
+После этого — самостоятельная проверка методов, затем консольный трекер расходов и классы. Сейчас в func.java всё закомментировано. / Then independent method practice, a console expense tracker and classes. All method blocks are currently commented out.
