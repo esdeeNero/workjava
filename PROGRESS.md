@@ -77,3 +77,13 @@
 Условие: непустое слово из маленьких английских букв, длина 1–100. Сравнить первую букву с последней и так до середины; каждую пару считать один раз. Примеры: abba → 0, abca → 1, abcd → 2, a → 0. / Compare mirrored characters, counting each pair once; ignore the center character.
 
 После проверки — собственные методы и позже консольный трекер расходов. На прямые вопросы отвечать кратко, не выдавать готовый код без просьбы. / Next: custom methods, then a console expense tracker. Keep hints focused; no unsolicited solutions.
+
+## 2026-12-03 — Методы / Methods
+
+Завершена последняя задача по строкам: несовпадающие симметричные пары. / Completed the final basic strings exercise: mismatching symmetric pairs.
+
+Начаты собственные методы: параметры, возвращаемое значение, return, вызов из main. Решены multiply и max. / Started custom methods: parameters, return values and calls from main; multiply and max completed.
+
+Дальше: isEven, возвращающий boolean. Проверки: 6 → true, 7 → false, 0 → true, -4 → true. Решение ещё не написано. / Next: isEven returning boolean; not implemented yet.
+
+Можно присылать только активные фрагменты кода. Не считать отсутствующие скобки в отрывке ошибкой без уточнения контекста. / Active snippets are sufficient; clarify context before treating omitted braces as errors.

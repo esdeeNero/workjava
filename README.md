@@ -4,13 +4,14 @@
 
 ## Сейчас / Current status
 
-**2 декабря 2026: изучаем строки. Следующая задача — количество несовпадающих симметричных пар.**
+**3 декабря 2026: базовые строки завершены, начали методы. Следующая задача — isEven.**
 
-**December 2, 2026: strings in progress. Next: count mismatching symmetric pairs.**
+**December 3, 2026: basic strings completed; methods started. Next: isEven.**
 
 - [Циклы / Loops](forwhilebreakcont.java)
 - [Массивы / Arrays](arrays.java)
 - [Строки / Strings](string.java)
+- [Методы / Methods](func.java)
 - [План обучения / Roadmap](PLAN.md)
 - [Журнал прогресса / Progress log](PROGRESS.md)
 
@@ -38,8 +39,18 @@ java arrays.java
 
 ## Строки / Strings
 
-`string.java`: сейчас активна самая длинная серия одинаковых символов. Ввод — одно непустое слово из маленьких английских букв, вывод — длина серии. / Active exercise: longest equal-character streak in a nonempty lowercase English word.
+`string.java`: сейчас активен подсчёт несовпадающих симметричных пар. Ввод — одно непустое слово, вывод — количество пар. / Active exercise: count mismatching mirrored character pairs in a nonempty word.
 
 ```sh
 java string.java
 ```
+
+## Методы / Methods
+
+`func.java`: multiply возвращает произведение (закомментирован), max возвращает максимум. Сейчас main вызывает max(3, 8). / multiply returns a product (commented out); max returns a maximum. The active main calls max(3, 8).
+
+```sh
+java func.java
+```
+
+Следующая задача: boolean isEven(int number), возвращает чётность, без печати внутри метода. Пока не решена. / Next: boolean isEven(int number), returning parity without printing. Not solved yet.
