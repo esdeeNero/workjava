@@ -134,20 +134,30 @@ void main() {
 //    }
 
     // самая длинная серия одинаковых символов
+//    String word = sc.next();
+//    int current = 1;
+//    int best = 1;
+//    for(int i = 0; i < word.length() - 1; i++) {
+//        if (word.charAt(i) == word.charAt(i + 1)) {
+//            current++;
+//        } else {
+//            current = 1;
+//        }
+//        if (current > best) {
+//            best = current;
+//        }
+//    }
+//    System.out.print(best);
+
+    // количество несовпадающих симметричных пар
     String word = sc.next();
-    int current = 1;
-    int best = 1;
-    for(int i = 0; i < word.length() - 1; i++) {
-        if (word.charAt(i) == word.charAt(i + 1)) {
-            current++;
-        } else {
-            current = 1;
-        }
-        if (current > best) {
-            best = current;
+    int count = 0;
+    for(int i = 0; i < word.length() / 2; i++){
+        char letter = word.charAt(i);
+        if ( letter != word.charAt(word.length() - 1 - i)){
+            count++;
         }
     }
-    System.out.print(best);
-
+    System.out.print(count);
 }
 
