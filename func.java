@@ -39,8 +39,8 @@ void main() {
 //    int result = countEven(new int[] {1, 3, 5});
 //    System.out.println(result);
 
-    int result = sumAboveLimit(new int[] {100, 300}, 300);
-    System.out.println(result);
+//    int result = sumAboveLimit(new int[] {100, 300}, 300);
+//    System.out.println(result);
 }
     // произведение двух чисел
 //    int multiply(int a, int b){
@@ -174,13 +174,13 @@ void main() {
 //    }
 
     // сумма расходов выше лимита
-    int sumAboveLimit(int[] a, int b){
-    int sum = 0;
-        for(int i = 0; i < a.length; i++){
-            int c = a[i];
-            if (b < c) {
-                sum += a[i];
-            }
-        }
-        return sum;
-    }
+//    int sumAboveLimit(int[] a, int b){
+//    int sum = 0;
+//        for(int i = 0; i < a.length; i++){
+//            int c = a[i];
+//            if (b < c) {
+//                sum += a[i];
+//            }
+//        }
+//        return sum;
+//    }
