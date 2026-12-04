@@ -3,9 +3,10 @@ import  java.util.Scanner;
 void main() {
     Scanner sc = new Scanner(System.in);
     int sum = 0;
-    System.out.println("Введите Ваш бюджет");
-    int money = sc.nextInt();
     int ostMoney = 0;
+    int[] expenses = new int[100];
+    int expenseCount = 0;
+    int money = readBudget(sc);
     while (true) {
         printMenu();
         int choice = sc.nextInt();
@@ -14,7 +15,13 @@ void main() {
             System.out.println("Введите сумму расходов");
             int sumrash = sc.nextInt();
             if (sumrash > 0){
-                sum += sumrash;
+                if (expenseCount < expenses.length){
+                    expenses[expenseCount] = sumrash;
+                    expenseCount++;
+                    sum += sumrash;
+                }else {
+                    System.out.println("Достигнут лимит расходов");
+                }
             }else {
                 System.out.println("Расход должен быть больше нуля");
             }
@@ -26,7 +33,7 @@ void main() {
             break;
         } else if (choice == 3) {
             System.out.println("Остаток бюджета");
-            ostMoney = money - sum;
+            ostMoney = remainingBudget(money, sum);
             System.out.println(ostMoney);
             if ( ostMoney < 0){
                 System.out.println("Бюджет превышен");
@@ -42,4 +49,22 @@ void main() {
 void printMenu(){
     System.out.println("0) Выход / 1) Добавление расхода" +
             " / 2) Сумма расходов / 3) Остаток бюджета");
+}
+
+// остаток бюджета
+int remainingBudget(int budget, int totalExpenses){
+    int difference = budget - totalExpenses;
+    return difference;
+}
+
+// ввод положительного бюджета
+int readBudget(Scanner sc){
+    System.out.println("Введите Ваш бюджет");
+    int money = sc.nextInt();
+    while (money < 0 || money == 0) {
+        System.out.println("Бюджет должен быть больше нуля");
+        System.out.println("Введите Ваш бюджет");
+        money = sc.nextInt();
+    }
+    return money;
 }
