@@ -53,4 +53,4 @@ Kafka, Kubernetes, глубокая JVM и системный дизайн не 
 
 ## Ближайший шаг / Immediate next step
 
-Консольный трекер начат в Main.java: меню, добавление расходов, сумма и остаток готовы. Дальше — remainingBudget, затем развиваем проект вместе с классами, коллекциями и файлами. Экзаменационные задачи сохраняем параллельно. / Console tracker started: menu, expense input, total and remainder implemented. Next: remainingBudget, then classes, collections and files alongside exam practice.
+Консольный трекер начат в Main.java: меню, добавление расходов, сумма и остаток готовы. remainingBudget и readBudget готовы; массив на 100 расходов добавлен. Дальше — команда 4 для списка, затем развиваем проект вместе с классами, коллекциями и файлами. Экзаменационные задачи сохраняем параллельно. / Console tracker started: menu, expense input, total and remainder implemented. Budget methods and fixed-capacity expense storage implemented. Next: list expenses, then classes, collections and files alongside exam practice.

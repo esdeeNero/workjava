@@ -4,9 +4,9 @@
 
 ## Сейчас / Current status
 
-**4 декабря 2026: базовые методы завершены. Трекер расходов начат. Следующий шаг — remainingBudget.**
+**4 декабря 2026: базовые методы завершены. Трекер расходов начат. Следующий шаг — команда 4, список расходов.**
 
-**December 4, 2026: basic methods completed. Expense tracker started. Next: remainingBudget.**
+**December 4, 2026: basic methods completed. Expense tracker started. Next: command 4, expense list.**
 
 - [Циклы / Loops](forwhilebreakcont.java)
 - [Массивы / Arrays](arrays.java)
@@ -65,8 +65,8 @@ countEven вызывает isEven: для запуска этого упражн
 java Main.java
 ```
 
-Сначала введите положительный целочисленный бюджет, затем команды: 1 — добавить положительный расход, 2 — общая сумма, 3 — остаток и предупреждение о превышении, 0 — выход. Меню вынесено в printMenu. / Enter a positive integer budget; commands: 1 add expense, 2 show total, 3 show remaining budget, 0 exit.
+Сначала введите целочисленный бюджет (при нуле и отрицательном ввод повторяется), затем команды: 1 — добавить положительный расход, 2 — общая сумма, 3 — остаток и предупреждение о превышении, 0 — выход. Меню вынесено в printMenu. / Enter a positive integer budget; commands: 1 add expense, 2 show total, 3 show remaining budget, 0 exit.
 
-Суммы в целых рублях. Пока нет хранения отдельных расходов и файлов; данные живут только до завершения программы. Нечисловой ввод и неположительный бюджет ещё не обрабатываются. / Whole-ruble amounts, session-only totals; individual records, files, nonnumeric input and budget validation are not implemented.
+Суммы в целых рублях. Отдельные расходы хранятся в массиве на 100 записей; при заполнении новый расход не меняет сумму. Данные живут только до завершения программы. Файлы и нечисловой ввод ещё не реализованы. / Up to 100 expenses are stored in memory; rejected additions do not affect totals. File persistence and nonnumeric input handling are not implemented.
 
-Следующий шаг — вынести расчёт остатка в remainingBudget, пока не реализовано. / Next: extract remainingBudget; not implemented yet.
+remainingBudget считает остаток, readBudget проверяет ввод бюджета. Следующий шаг — команда 4 для списка расходов; пока не реализована. / Budget calculation and validated budget input are extracted into methods. Next: command 4 to list expenses; not implemented yet.

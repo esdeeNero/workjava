@@ -113,3 +113,11 @@
 Разобрали: чтение команды внутри цикла; сумма хранится до цикла; последний расход отличается от общей суммы; void печатает без return значения. / Reviewed repeated input, persistent totals, latest vs total expenses and void methods.
 
 **Следующее задание: remainingBudget принимает два int (бюджет и сумму), возвращает разницу. Вызвать в команде 3. Пока не реализовано.** / **Next: remainingBudget returns budget minus total; call it in command 3. Not implemented.**
+
+## 2026-12-04 — Ввод бюджета и хранение расходов / Budget input and storage
+
+Готовы remainingBudget и readBudget с повторным вводом неположительного бюджета. Добавлен массив на 100 расходов и expenseCount. Принимаются только положительные расходы при наличии места; запись, счётчик и сумма обновляются вместе. / Implemented budget methods and storage for 100 expenses with consistent validation and totals.
+
+Проверены повторный ввод бюджета, сумма и остаток, отклонение неположительных расходов и отказ на 101-й записи без изменения суммы. / Verified budget retries, totals, remainder, invalid expenses and capacity rejection.
+
+**Дальше — команда 4: показать сохранённые расходы. Пока не реализована.** Если expenseCount == 0 — «Расходов пока нет», иначе пройти до expenseCount и вывести записи. Затем вынести вывод в отдельный метод. / **Next: command 4 to list expenses, not implemented.** Handle an empty list, print only populated entries, then extract a method.
