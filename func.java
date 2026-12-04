@@ -35,6 +35,12 @@ void main() {
 
 //    boolean result = isSorted(new int[] {1, 2, 2, 5});
 //    System.out.println(result);
+
+//    int result = countEven(new int[] {1, 3, 5});
+//    System.out.println(result);
+
+    int result = sumAboveLimit(new int[] {100, 300}, 300);
+    System.out.println(result);
 }
     // произведение двух чисел
 //    int multiply(int a, int b){
@@ -156,4 +162,25 @@ void main() {
 //        return true;
 //    }
 
+    // количество четных через isEven
+//    int countEven(int[] a){
+//    int count = 0;
+//        for(int i =0; i< a.length; i++){
+//            if(isEven(a[i])){
+//                count++;
+//            }
+//        }
+//        return count;
+//    }
 
+    // сумма расходов выше лимита
+    int sumAboveLimit(int[] a, int b){
+    int sum = 0;
+        for(int i = 0; i < a.length; i++){
+            int c = a[i];
+            if (b < c) {
+                sum += a[i];
+            }
+        }
+        return sum;
+    }
