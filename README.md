@@ -4,9 +4,9 @@
 
 ## Сейчас / Current status
 
-**3 декабря 2026: базовые строки завершены, начали методы. Следующая задача — countEven с вызовом isEven.**
+**4 декабря 2026: базовые методы завершены. Дальше — консольный трекер расходов.**
 
-**December 3, 2026: basic strings completed; methods started. Next: countEven calling isEven.**
+**December 4, 2026: basic methods completed. Next: console expense tracker.**
 
 - [Циклы / Loops](forwhilebreakcont.java)
 - [Массивы / Arrays](arrays.java)
@@ -47,10 +47,12 @@ java string.java
 
 ## Методы / Methods
 
-`func.java`: сохранены упражнения на параметры, return, строки и массивы. Все блоки сейчас закомментированы, main пустой. Для запуска включи нужный метод и его вызов. / Method exercises are preserved; all blocks are currently commented out and main is empty. Enable the chosen method and its call to run it.
+`func.java`: упражнения на параметры, return, строки и массивы. Сейчас активен sumAboveLimit: сумма расходов строго выше лимита. Остальные блоки закомментированы. / Method exercises; sumAboveLimit is active, other blocks are commented out.
 
 ```sh
 java func.java
 ```
 
-Следующая задача: countEven принимает массив, считает чётные через вызов isEven и возвращает количество. Пока не решена. / Next: countEven counts even array elements by calling isEven; not implemented yet.
+countEven вызывает isEven: для запуска этого упражнения нужно включить оба метода и его вызов. / To run countEven, enable both countEven and isEven, plus the call in main.
+
+Следующий этап — консольный трекер расходов, который ученик пишет по шагам. Проект ещё не начат. / Next: a learner-written console expense tracker. Not started yet.

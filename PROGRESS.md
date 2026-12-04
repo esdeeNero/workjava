@@ -97,3 +97,11 @@
 **Дальше: countEven(int[] a), внутри вызвать isEven для каждого элемента. Ещё не решено.** Примеры: {3,-2,7,0,4} → 3; {1,3,5} → 0; {} → 0. / **Next: countEven calling isEven for each array element; not implemented.**
 
 После этого — самостоятельная проверка методов, затем консольный трекер расходов и классы. Сейчас в func.java всё закомментировано. / Then independent method practice, a console expense tracker and classes. All method blocks are currently commented out.
+
+## 2026-12-04 — Базовые методы завершены / Basic methods completed
+
+Решены countEven с вызовом isEven и самостоятельная sumAboveLimit. / Completed countEven calling isEven and independent sumAboveLimit.
+
+Текущий активный пример в func.java — sumAboveLimit. Базовый блок завершён; самостоятельность и пройденные приёмы продолжаем проверять в новых задачах. / Active example: sumAboveLimit. Basic coverage completed; reinforce skills through new problems.
+
+**Дальше — начать консольный трекер расходов. Проект пока не написан.** Ученик реализует его по шагам, без готового решения заранее. / **Next: begin the console expense tracker. Not implemented yet.** The learner writes it incrementally with focused hints.

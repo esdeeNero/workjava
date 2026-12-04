@@ -1,6 +1,6 @@
 # План обучения / Learning roadmap
 
-Обновлено / Updated: 2026-12-03.
+Обновлено / Updated: 2026-12-04.
 
 Цель: подготовиться к отбору на Java-стажировку Т‑Банка. Выполненный пункт означает, что тема отработана на базовых упражнениях, а не освоена безошибочно. / Goal: prepare for a Java internship selection. Completed items indicate basic practice, not mastery.
 
@@ -11,7 +11,7 @@
 - [x] 3. Суммы, счётчики, минимум/максимум, цифры и делители / Sums, counters, extrema, digits and divisors.
 - [x] 4. break, continue, boolean found, серии чисел / Loop control, found flags and streaks.
 - [x] 5. Базовые массивы: ввод, вывод, изменение, поиск индексов, обмен, разворот и соседи / Basic arrays completed: input, output, mutation, index search, swaps, reversal and neighbors.
-- [ ] 6. Строки и методы: символы, параметры, return / Strings and methods: characters, parameters, return. **Базовые строки завершены. Методы: параметры, boolean, строки, массивы и ранний return отработаны; дальше — countEven с вызовом isEven, затем самостоятельная проверка. / Basic strings completed. Methods: parameters, booleans, strings, arrays and early return practiced; next: countEven calling isEven, then independent practice.**
+- [x] 6. Базовые строки и методы: параметры, return, массивы, ранний выход и вызов метода из метода / Basic strings and methods completed.
 - [ ] 7. Алгоритмы: сложность, сортировки, бинарный поиск, задачи на массивы и строки / Complexity, sorting, binary search and practice.
 - [ ] 8. ООП: классы, объекты, конструкторы, инкапсуляция, интерфейсы / OOP fundamentals.
 - [ ] 9. Java Core: исключения, сравнение объектов, equals/hashCode, generics / Exceptions, object equality and generics.
@@ -50,3 +50,7 @@
 Kafka, Kubernetes, глубокая JVM и системный дизайн не являются ближайшим приоритетом. / Advanced infrastructure and system design are deferred.
 
 Предпочтение: на точечный вопрос отвечать прямо, без готового кода. Решение давать только по просьбе. / Preference: answer focused questions directly; provide full solutions only when requested.
+
+## Ближайший шаг / Immediate next step
+
+Консольный трекер расходов: ученик пишет сам небольшими шагами. Начать с минимального меню и расчётов через методы, затем развивать вместе с изучением классов, коллекций и файлов. Проект не должен вытеснять задачи к экзамену. / Learner-written console expense tracker: start with a small menu and methods, then evolve alongside classes, collections and files. Keep exam practice in parallel.
