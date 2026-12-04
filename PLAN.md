@@ -53,4 +53,4 @@ Kafka, Kubernetes, глубокая JVM и системный дизайн не 
 
 ## Ближайший шаг / Immediate next step
 
-Консольный трекер расходов: ученик пишет сам небольшими шагами. Начать с минимального меню и расчётов через методы, затем развивать вместе с изучением классов, коллекций и файлов. Проект не должен вытеснять задачи к экзамену. / Learner-written console expense tracker: start with a small menu and methods, then evolve alongside classes, collections and files. Keep exam practice in parallel.
+Консольный трекер начат в Main.java: меню, добавление расходов, сумма и остаток готовы. Дальше — remainingBudget, затем развиваем проект вместе с классами, коллекциями и файлами. Экзаменационные задачи сохраняем параллельно. / Console tracker started: menu, expense input, total and remainder implemented. Next: remainingBudget, then classes, collections and files alongside exam practice.

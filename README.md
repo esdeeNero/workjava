@@ -4,9 +4,9 @@
 
 ## Сейчас / Current status
 
-**4 декабря 2026: базовые методы завершены. Дальше — консольный трекер расходов.**
+**4 декабря 2026: базовые методы завершены. Трекер расходов начат. Следующий шаг — remainingBudget.**
 
-**December 4, 2026: basic methods completed. Next: console expense tracker.**
+**December 4, 2026: basic methods completed. Expense tracker started. Next: remainingBudget.**
 
 - [Циклы / Loops](forwhilebreakcont.java)
 - [Массивы / Arrays](arrays.java)
@@ -55,4 +55,18 @@ java func.java
 
 countEven вызывает isEven: для запуска этого упражнения нужно включить оба метода и его вызов. / To run countEven, enable both countEven and isEven, plus the call in main.
 
-Следующий этап — консольный трекер расходов, который ученик пишет по шагам. Проект ещё не начат. / Next: a learner-written console expense tracker. Not started yet.
+Базовые упражнения сохранены; сейчас все блоки в func.java закомментированы. / Basic exercises are preserved; all blocks in func.java are currently commented out.
+
+## Трекер расходов / Expense tracker
+
+[Main.java](Main.java) — первая консольная версия. / First console version.
+
+```sh
+java Main.java
+```
+
+Сначала введите положительный целочисленный бюджет, затем команды: 1 — добавить положительный расход, 2 — общая сумма, 3 — остаток и предупреждение о превышении, 0 — выход. Меню вынесено в printMenu. / Enter a positive integer budget; commands: 1 add expense, 2 show total, 3 show remaining budget, 0 exit.
+
+Суммы в целых рублях. Пока нет хранения отдельных расходов и файлов; данные живут только до завершения программы. Нечисловой ввод и неположительный бюджет ещё не обрабатываются. / Whole-ruble amounts, session-only totals; individual records, files, nonnumeric input and budget validation are not implemented.
+
+Следующий шаг — вынести расчёт остатка в remainingBudget, пока не реализовано. / Next: extract remainingBudget; not implemented yet.

@@ -105,3 +105,11 @@
 Текущий активный пример в func.java — sumAboveLimit. Базовый блок завершён; самостоятельность и пройденные приёмы продолжаем проверять в новых задачах. / Active example: sumAboveLimit. Basic coverage completed; reinforce skills through new problems.
 
 **Дальше — начать консольный трекер расходов. Проект пока не написан.** Ученик реализует его по шагам, без готового решения заранее. / **Next: begin the console expense tracker. Not implemented yet.** The learner writes it incrementally with focused hints.
+
+## 2026-12-04 — Трекер расходов / Expense tracker
+
+В Main.java готовы: повторяющееся меню, выход, неизвестная команда, положительные расходы, общая сумма, бюджет, остаток и предупреждение о превышении. Меню вынесено в void printMenu(). / Implemented menu, exit, command handling, expense accumulation, budget remainder and overspending warning; printMenu extracted.
+
+Разобрали: чтение команды внутри цикла; сумма хранится до цикла; последний расход отличается от общей суммы; void печатает без return значения. / Reviewed repeated input, persistent totals, latest vs total expenses and void methods.
+
+**Следующее задание: remainingBudget принимает два int (бюджет и сумму), возвращает разницу. Вызвать в команде 3. Пока не реализовано.** / **Next: remainingBudget returns budget minus total; call it in command 3. Not implemented.**
