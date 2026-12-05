@@ -14,15 +14,15 @@ void main() {
             System.out.println("Добавление расхода");
             System.out.println("Введите сумму расходов");
             int sumrash = sc.nextInt();
-            if (sumrash > 0){
-                if (expenseCount < expenses.length){
+            if (sumrash > 0) {
+                if (expenseCount < expenses.length) {
                     expenses[expenseCount] = sumrash;
                     expenseCount++;
                     sum += sumrash;
-                }else {
+                } else {
                     System.out.println("Достигнут лимит расходов");
                 }
-            }else {
+            } else {
                 System.out.println("Расход должен быть больше нуля");
             }
         } else if (choice == 2) {
@@ -35,8 +35,16 @@ void main() {
             System.out.println("Остаток бюджета");
             ostMoney = remainingBudget(money, sum);
             System.out.println(ostMoney);
-            if ( ostMoney < 0){
+            if (ostMoney < 0) {
                 System.out.println("Бюджет превышен");
+            }
+        } else if (choice == 4) {
+            if (expenseCount == 0) {
+                System.out.println("Расходов пока нет");
+            } else {
+                for (int i = 0; i < expenseCount; i++) {
+                    System.out.println(expenses[i]);
+                }
             }
         } else {
             System.out.println("Неизвестная команда");
@@ -48,7 +56,7 @@ void main() {
 // меню команд
 void printMenu(){
     System.out.println("0) Выход / 1) Добавление расхода" +
-            " / 2) Сумма расходов / 3) Остаток бюджета");
+            " / 2) Сумма расходов / 3) Остаток бюджета / 4) Показать все расходы");
 }
 
 // остаток бюджета
