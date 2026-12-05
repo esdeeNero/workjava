@@ -1,6 +1,6 @@
 # План обучения / Learning roadmap
 
-Обновлено / Updated: 2026-12-04.
+Обновлено / Updated: 2026-12-05.
 
 Цель: подготовиться к отбору на Java-стажировку Т‑Банка. Выполненный пункт означает, что тема отработана на базовых упражнениях, а не освоена безошибочно. / Goal: prepare for a Java internship selection. Completed items indicate basic practice, not mastery.
 
@@ -53,4 +53,4 @@ Kafka, Kubernetes, глубокая JVM и системный дизайн не 
 
 ## Ближайший шаг / Immediate next step
 
-Консольный трекер начат в Main.java: меню, добавление расходов, сумма и остаток готовы. remainingBudget и readBudget готовы; массив на 100 расходов добавлен. Дальше — команда 4 для списка, затем развиваем проект вместе с классами, коллекциями и файлами. Экзаменационные задачи сохраняем параллельно. / Console tracker started: menu, expense input, total and remainder implemented. Budget methods and fixed-capacity expense storage implemented. Next: list expenses, then classes, collections and files alongside exam practice.
+Консольный трекер начат в Main.java: меню, добавление расходов, сумма и остаток готовы. remainingBudget и readBudget готовы; массив на 100 расходов добавлен. Команда 4 для списка готова. Дальше — вынести вывод в printExpenses, затем развиваем проект вместе с классами, коллекциями и файлами. Экзаменационные задачи сохраняем параллельно. / Console tracker started: menu, expense input, total and remainder implemented. Budget methods and fixed-capacity expense storage implemented. Expense listing implemented. Next: extract printExpenses, then classes, collections and files alongside exam practice.

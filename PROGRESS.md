@@ -121,3 +121,11 @@
 Проверены повторный ввод бюджета, сумма и остаток, отклонение неположительных расходов и отказ на 101-й записи без изменения суммы. / Verified budget retries, totals, remainder, invalid expenses and capacity rejection.
 
 **Дальше — команда 4: показать сохранённые расходы. Пока не реализована.** Если expenseCount == 0 — «Расходов пока нет», иначе пройти до expenseCount и вывести записи. Затем вынести вывод в отдельный метод. / **Next: command 4 to list expenses, not implemented.** Handle an empty list, print only populated entries, then extract a method.
+
+## 2026-12-05 — Список расходов / Expense list
+
+Добавлена команда 4: пустой список и вывод только expenseCount записей. Исправлена лишняя скобка перед обработкой неизвестной команды. / Added command 4 and fixed an extra brace before the unknown-command branch.
+
+Проверены пустой список, два сохранённых расхода, неизвестная команда, сумма, остаток и выход. / Verified empty and populated lists, unknown command, totals, remainder and exit.
+
+**Дальше: вынести список в void printExpenses(int[] expenses, int expenseCount). Пока не реализовано.** В команде 4 оставить вызов, проверку пустоты и цикл перенести в метод. / **Next: extract printExpenses; not implemented.**
