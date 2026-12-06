@@ -39,11 +39,19 @@ void main() {
                 System.out.println("Бюджет превышен");
             }
         } else if (choice == 4) {
-            if (expenseCount == 0) {
+            printExpenses(expenses, expenseCount);
+        } else if (choice == 5) {
+            if ( expenseCount == 0) {
                 System.out.println("Расходов пока нет");
-            } else {
-                for (int i = 0; i < expenseCount; i++) {
-                    System.out.println(expenses[i]);
+            }else {
+                printExpenses(expenses, expenseCount);
+                System.out.println("Введите номер расхода");
+                int expense = sc.nextInt();
+                if (expense >= 1 && expense <= expenseCount){
+                    int indexExpense = expense - 1;
+                    System.out.println(expenses[indexExpense]);
+                }else {
+                    System.out.println("Неверный номер расхода");
                 }
             }
         } else {
@@ -56,7 +64,8 @@ void main() {
 // меню команд
 void printMenu(){
     System.out.println("0) Выход / 1) Добавление расхода" +
-            " / 2) Сумма расходов / 3) Остаток бюджета / 4) Показать все расходы");
+            " / 2) Сумма расходов / 3) Остаток бюджета / 4) Показать все расходы" +
+            " / 5) Удаление расхода");
 }
 
 // остаток бюджета
@@ -75,4 +84,15 @@ int readBudget(Scanner sc){
         money = sc.nextInt();
     }
     return money;
+}
+// Для текста используется %s, для целого числа - %d.
+void printExpenses(int[] expenses, int countExpenses){
+    if (countExpenses == 0) {
+        System.out.println("Расходов пока нет");
+    } else {
+        for (int i = 0; i < countExpenses; i++) {
+            int numberList = i+1;
+            System.out.printf("%d) %d руб.%n", numberList, expenses[i]);
+        }
+    }
 }
