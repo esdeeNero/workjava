@@ -129,3 +129,13 @@
 Проверены пустой список, два сохранённых расхода, неизвестная команда, сумма, остаток и выход. / Verified empty and populated lists, unknown command, totals, remainder and exit.
 
 **Дальше: вынести список в void printExpenses(int[] expenses, int expenseCount). Пока не реализовано.** В команде 4 оставить вызов, проверку пустоты и цикл перенести в метод. / **Next: extract printExpenses; not implemented.**
+
+## 2026-12-06 — Нумерация и выбор расхода / Numbered expense selection
+
+Вывод вынесен в printExpenses, добавлены номера с единицы через printf. Команда 5 обрабатывает пустой список и неверный номер, для верного номера показывает expenses[number - 1]. / Extracted printExpenses, added printf numbering and validated selection in command 5.
+
+**Пауза: само удаление пока не реализовано.** В блоке правильного номера вычесть удаляемое значение из sum до сдвига, сдвинуть следующие записи влево, уменьшить expenseCount и обнулить освободившуюся ячейку. / **Paused before actual deletion:** subtract the selected expense, shift remaining entries left, decrement count and clear the unused slot.
+
+Начать с вычитания и сдвига, ученик пишет сам. Не подменять задание готовым кодом. / Start with subtraction and shifting; learner writes the code with hints.
+
+Проверены пустой список, нумерация, неверный и верный выбор; сумма после выбора не меняется. / Verified empty list, numbering, invalid/valid selection and unchanged total.

@@ -4,9 +4,9 @@
 
 ## Сейчас / Current status
 
-**5 декабря 2026: базовые методы завершены. Трекер расходов начат. Команда 4 готова. Следующий шаг — printExpenses.**
+**6 декабря 2026: базовые методы завершены. Трекер расходов начат. Команда 4 готова. printExpenses готов. Дальше — само удаление расхода.**
 
-**December 5, 2026: basic methods completed. Expense tracker started. Expense listing implemented. Next: printExpenses.**
+**December 6, 2026: basic methods completed. Expense tracker started. Expense listing implemented. printExpenses completed. Next: actual expense deletion.**
 
 - [Циклы / Loops](forwhilebreakcont.java)
 - [Массивы / Arrays](arrays.java)
@@ -70,3 +70,5 @@ java Main.java
 Суммы в целых рублях. Отдельные расходы хранятся в массиве на 100 записей; при заполнении новый расход не меняет сумму. Данные живут только до завершения программы. Файлы и нечисловой ввод ещё не реализованы. / Up to 100 expenses are stored in memory; rejected additions do not affect totals. File persistence and nonnumeric input handling are not implemented.
 
 remainingBudget считает остаток, readBudget проверяет ввод бюджета. Команда 4 показывает записанные расходы или сообщение о пустом списке. Следующий шаг — вынести вывод в printExpenses, пока не реализовано. / Budget calculation and input use separate methods; command 4 lists expenses. Next: extract printExpenses, not implemented yet.
+
+Команда 4 теперь вызывает printExpenses и показывает расходы с номерами от 1. Команда 5 пока только проверяет номер и показывает выбранное значение — несмотря на название меню, удаления ещё нет. / Command 4 prints numbered expenses through printExpenses. Command 5 currently validates a selection and displays its value; actual deletion is not implemented.
