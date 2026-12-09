@@ -139,3 +139,13 @@
 Начать с вычитания и сдвига, ученик пишет сам. Не подменять задание готовым кодом. / Start with subtraction and shifting; learner writes the code with hints.
 
 Проверены пустой список, нумерация, неверный и верный выбор; сумма после выбора не меняется. / Verified empty list, numbering, invalid/valid selection and unchanged total.
+
+## 2026-12-09 — Удаление, ввод и сохранение / Deletion, input and saving
+
+Готово: удаление через removeExpense с возвратом нового счётчика; readInt через hasNextInt и next; readBudget использует readInt; команда 6 вызывает saveExpenses с try/catch IOException. / Implemented extracted deletion, safe integer input and file saving.
+
+Формат expenses.txt: положительный бюджет первой строкой, затем расходы. Повторная запись заменяет файл. Локальные данные исключены из Git. / File format: budget then expenses, one integer per line; overwrite on save. Local data ignored by Git.
+
+Проверены неверный ввод, удаление, сумма и повторное сохранение в изолированной временной папке. / Verified invalid input, deletion, totals and repeated saving in an isolated temporary directory.
+
+**Дальше — чтение из файла. Загрузка пока не написана.** Начать с небольшого упражнения, затем подключить восстановление бюджета, массива, счётчика и суммы. / **Next: file reading; loading not implemented.** Start small, then restore budget, expenses, count and total.

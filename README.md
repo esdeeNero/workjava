@@ -4,9 +4,9 @@
 
 ## Сейчас / Current status
 
-**6 декабря 2026: базовые методы завершены. Трекер расходов начат. Команда 4 готова. printExpenses готов. Дальше — само удаление расхода.**
+**9 декабря 2026: базовые методы завершены. Трекер расходов начат. Команда 4 готова. printExpenses готов. Дальше — само удаление расхода.**
 
-**December 6, 2026: basic methods completed. Expense tracker started. Expense listing implemented. printExpenses completed. Next: actual expense deletion.**
+**December 9, 2026: basic methods completed. Expense tracker started. Expense listing implemented. printExpenses completed. Next: actual expense deletion.**
 
 - [Циклы / Loops](forwhilebreakcont.java)
 - [Массивы / Arrays](arrays.java)
@@ -72,3 +72,11 @@ java Main.java
 remainingBudget считает остаток, readBudget проверяет ввод бюджета. Команда 4 показывает записанные расходы или сообщение о пустом списке. Следующий шаг — вынести вывод в printExpenses, пока не реализовано. / Budget calculation and input use separate methods; command 4 lists expenses. Next: extract printExpenses, not implemented yet.
 
 Команда 4 теперь вызывает printExpenses и показывает расходы с номерами от 1. Команда 5 пока только проверяет номер и показывает выбранное значение — несмотря на название меню, удаления ещё нет. / Command 4 prints numbered expenses through printExpenses. Command 5 currently validates a selection and displays its value; actual deletion is not implemented.
+
+## Сохранение / Saving
+
+Команда 5 теперь удаляет выбранную запись через removeExpense и обновляет сумму. readInt проверяет целочисленный ввод во всех командах и при вводе бюджета. / Command 5 deletes a record and updates totals; readInt validates integer input.
+
+Команда 6 сохраняет expenses.txt в рабочей папке: бюджет на первой строке, затем каждый расход с новой строки. Повторное сохранение перезаписывает файл. IOException обрабатывается сообщением, программа продолжает работу. / Command 6 writes budget and expenses to expenses.txt; subsequent saves overwrite it. I/O errors are reported without exiting.
+
+expenses.txt и practice.txt исключены из Git как локальные данные. Загрузка ещё не реализована: после перезапуска данные нужно будет прочитать из файла. **Следующий шаг — загрузка.** / Local data files are ignored. Loading is not implemented yet and is the next task.
