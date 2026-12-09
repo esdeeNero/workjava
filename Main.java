@@ -1,4 +1,8 @@
 import  java.util.Scanner;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.io.IOException;
+
 // трекер расходов
 void main() {
     Scanner sc = new Scanner(System.in);
@@ -9,11 +13,11 @@ void main() {
     int money = readBudget(sc);
     while (true) {
         printMenu();
-        int choice = sc.nextInt();
+        int choice = readInt(sc);
         if (choice == 1) {
             System.out.println("Добавление расхода");
             System.out.println("Введите сумму расходов");
-            int sumrash = sc.nextInt();
+            int sumrash = readInt(sc);
             if (sumrash > 0) {
                 if (expenseCount < expenses.length) {
                     expenses[expenseCount] = sumrash;
@@ -46,14 +50,17 @@ void main() {
             }else {
                 printExpenses(expenses, expenseCount);
                 System.out.println("Введите номер расхода");
-                int expense = sc.nextInt();
+                int expense = readInt(sc);
                 if (expense >= 1 && expense <= expenseCount){
                     int indexExpense = expense - 1;
-                    System.out.println(expenses[indexExpense]);
+                    sum = sum - expenses[indexExpense];
+                    expenseCount = removeExpense(expenses, expenseCount, indexExpense);
                 }else {
                     System.out.println("Неверный номер расхода");
                 }
             }
+        } else if (choice == 6) {
+            saveExpenses(money, expenses, expenseCount);
         } else {
             System.out.println("Неизвестная команда");
             System.out.println("Возможные команды");
@@ -65,7 +72,7 @@ void main() {
 void printMenu(){
     System.out.println("0) Выход / 1) Добавление расхода" +
             " / 2) Сумма расходов / 3) Остаток бюджета / 4) Показать все расходы" +
-            " / 5) Удаление расхода");
+            " / 5) Удаление расхода / 6) Сохранить расходы");
 }
 
 // остаток бюджета
@@ -77,11 +84,11 @@ int remainingBudget(int budget, int totalExpenses){
 // ввод положительного бюджета
 int readBudget(Scanner sc){
     System.out.println("Введите Ваш бюджет");
-    int money = sc.nextInt();
+    int money = readInt(sc);
     while (money < 0 || money == 0) {
         System.out.println("Бюджет должен быть больше нуля");
         System.out.println("Введите Ваш бюджет");
-        money = sc.nextInt();
+        money = readInt(sc);
     }
     return money;
 }
@@ -96,3 +103,40 @@ void printExpenses(int[] expenses, int countExpenses){
         }
     }
 }
+
+// удаление расхода со сдвигом
+int removeExpense(int[] expenses, int expenseCount, int index){
+        for (int i = index; i < expenseCount - 1; i++){
+            expenses[i] = expenses[i + 1];
+        }
+        expenseCount--;
+        expenses[expenseCount] = 0;
+        return expenseCount;
+}
+
+// ввод целого числа с проверкой
+int readInt(Scanner sc){
+        while (!sc.hasNextInt()) {
+            System.out.println("Это не целое число. Попробуйте ещё раз:");
+            sc.next();
+        }
+        int number = sc.nextInt();
+    return number;
+}
+
+// сохранение бюджета и расходов
+void saveExpenses(int budget, int[] expenses, int expensesCount){
+    String text = budget + "\n";
+    for(int i = 0; i < expensesCount; i++){
+        text += expenses[i] + "\n";
+    }
+//    System.out.println(text);
+    try{
+        Files.writeString(Path.of("expenses.txt"), text);
+        System.out.println("Файл сохранен");
+    }
+    catch (IOException e){
+        System.out.println("Не удалось сохранить файл");
+    }
+}
+

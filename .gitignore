@@ -3,3 +3,7 @@ out/
 *.class
 *.iml
 .DS_Store
+
+# локальные данные
+/expenses.txt
+/practice.txt
