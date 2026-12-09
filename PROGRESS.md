@@ -149,3 +149,7 @@
 Проверены неверный ввод, удаление, сумма и повторное сохранение в изолированной временной папке. / Verified invalid input, deletion, totals and repeated saving in an isolated temporary directory.
 
 **Дальше — чтение из файла. Загрузка пока не написана.** Начать с небольшого упражнения, затем подключить восстановление бюджета, массива, счётчика и суммы. / **Next: file reading; loading not implemented.** Start small, then restore budget, expenses, count and total.
+
+## 2026-12-09 — Ревью / Review
+
+Результаты в REVIEW.md: воспроизведены переполнение int и исключение при EOF. Основной сценарий и обработка ошибки записи проверены во временной папке. Код не изменён; исправления предстоит разобрать отдельно. / See REVIEW.md for confirmed overflow and EOF issues. Normal flow and I/O-error recovery checked in isolation; code unchanged.

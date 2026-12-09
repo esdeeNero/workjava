@@ -80,3 +80,5 @@ remainingBudget считает остаток, readBudget проверяет в�
 Команда 6 сохраняет expenses.txt в рабочей папке: бюджет на первой строке, затем каждый расход с новой строки. Повторное сохранение перезаписывает файл. IOException обрабатывается сообщением, программа продолжает работу. / Command 6 writes budget and expenses to expenses.txt; subsequent saves overwrite it. I/O errors are reported without exiting.
 
 expenses.txt и practice.txt исключены из Git как локальные данные. Загрузка ещё не реализована: после перезапуска данные нужно будет прочитать из файла. **Следующий шаг — загрузка.** / Local data files are ignored. Loading is not implemented yet and is the next task.
+
+[Ревью кода от 9 декабря / Code review](REVIEW.md) — две подтверждённые ошибки: переполнение суммы и необработанный конец ввода. / Two confirmed issues: total overflow and unhandled EOF.
