@@ -61,6 +61,8 @@ void main() {
             }
         } else if (choice == 6) {
             saveExpenses(money, expenses, expenseCount);
+        } else if (choice == 7){
+            loadExpenses();
         } else {
             System.out.println("Неизвестная команда");
             System.out.println("Возможные команды");
@@ -72,7 +74,8 @@ void main() {
 void printMenu(){
     System.out.println("0) Выход / 1) Добавление расхода" +
             " / 2) Сумма расходов / 3) Остаток бюджета / 4) Показать все расходы" +
-            " / 5) Удаление расхода / 6) Сохранить расходы");
+            " / 5) Удаление расхода / 6) Сохранить расходы" +
+            "/ 7) Загрузить расходы");
 }
 
 // остаток бюджета
@@ -137,6 +140,19 @@ void saveExpenses(int budget, int[] expenses, int expensesCount){
     }
     catch (IOException e){
         System.out.println("Не удалось сохранить файл");
+    }
+}
+
+// чтение бюджета из файла, пока без восстановления
+void loadExpenses(){
+    try{
+        String text = Files.readString(Path.of("expenses.txt"));
+        Scanner fileScanner = new Scanner(text);
+        int loadBudget = fileScanner.nextInt();
+        System.out.println(loadBudget);
+    }
+    catch (IOException e){
+        System.out.println("Не удалось прочитать файл");
     }
 }
 
