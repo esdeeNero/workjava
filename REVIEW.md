@@ -2,7 +2,7 @@
 
 Дата / Date: 2026-12-09. Проверен / Reviewed: Main.java, commit ab76db2.
 
-## Что поправить
+## Замечания исходного ревью / Original findings
 
 ### P2 — переполнение суммы, Main.java:25
 
@@ -46,3 +46,9 @@
 - **P2: unhandled EOF** at Main.java:119–121. With no remaining token, next() throws NoSuchElementException. Distinguish invalid input from end-of-input and propagate an explicit termination signal.
 - Normal validation, deletion, listing, saving and recovery after an I/O failure passed isolated execution checks.
 - File loading is planned, not implemented. Source code was preserved for learner-led fixes.
+
+## Статус на 2026-12-10 / Resolution status
+
+Оба замечания исправлены: сумма, остаток, результат remainingBudget и BudgetData.sum используют long; readInt различает EOF, а main перехватывает сигнал и завершает работу с предупреждением. Загрузка реализована и проверяет файл до замены состояния. / Both findings resolved with long arithmetic and explicit EOF handling. Validated loading is now implemented.
+
+Текущие файлы: expense-tracker/Main.java и expense-tracker/BudgetData.java. Номера строк выше относятся к исходному ревью. / Paths moved; original line numbers are historical.

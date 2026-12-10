@@ -7,3 +7,6 @@ out/
 # локальные данные
 /expenses.txt
 /practice.txt
+
+/expense-tracker/expenses.txt
+/expense-tracker/practice.txt

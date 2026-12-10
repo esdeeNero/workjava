@@ -161,3 +161,11 @@
 Проверены корректное чтение бюджета и отсутствие файла во временной папке. Текущее состояние трекера не изменяется. Пустой и повреждённый файл ещё не защищены. / Checked valid budget reading and missing-file handling in isolation. No state restoration or malformed-file validation yet.
 
 **Дальше: после бюджета while(fileScanner.hasNextInt()), читать и выводить очередной расход. Этот шаг пока не реализован.** / **Next: read and print remaining expenses in a hasNextInt loop; not implemented.**
+
+## 2026-12-10 — Первая версия завершена / First release completed
+
+Реализованы полная загрузка через BudgetData, проверка содержимого файла с сохранением текущих данных при отказе, long для общей суммы и остатка, EOF через исключение и catch в main. / Implemented complete loading, file validation, long totals and graceful EOF handling.
+
+Итоговая проверка: 27 сценариев пройдены. Проект перенесён в expense-tracker/ с отдельными инструкцией, скриптом запуска и конфигурацией IntelliJ. Пользовательские данные перенесены в ту же папку и исключены из Git. / Passed 27 scenarios; moved the app and ignored local data into a standalone project directory.
+
+**Дальше — ООП: классы, объекты, поля и конструкторы.** BudgetData — уже знакомый пример класса. / **Next: OOP fundamentals; BudgetData is the first example.**

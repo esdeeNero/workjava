@@ -51,10 +51,16 @@ Kafka, Kubernetes, глубокая JVM и системный дизайн не 
 
 Предпочтение: на точечный вопрос отвечать прямо, без готового кода. Решение давать только по просьбе. / Preference: answer focused questions directly; provide full solutions only when requested.
 
-## Ближайший шаг / Immediate next step
+## Предыдущие этапы проекта / Previous project checkpoints
 
 Консольный трекер начат в Main.java: меню, добавление расходов, сумма и остаток готовы. remainingBudget и readBudget готовы; массив на 100 расходов добавлен. Команда 4 для списка готова. printExpenses готов; выбор записи для команды 5 работает. Дальше — удаление со сдвигом массива, затем развиваем проект вместе с классами, коллекциями и файлами. Экзаменационные задачи сохраняем параллельно. / Console tracker started: menu, expense input, total and remainder implemented. Budget methods and fixed-capacity expense storage implemented. Expense listing implemented. printExpenses and record selection implemented. Next: deletion with array shifting, then classes, collections and files alongside exam practice.
 
 Текущая точка: удаление, проверка ввода и сохранение в файл готовы. Дальше — чтение и проверка сохранённых данных, затем классы и коллекции. / Current checkpoint: deletion, input validation and file saving completed. Next: load and validate saved data, then classes and collections.
 
 Загрузка начата: команда 7 читает и выводит бюджет. Дальше — чтение остальных расходов, затем валидация и восстановление состояния. / Loading started: command 7 reads and prints the budget. Next: read expenses, then validate and restore state.
+
+## Актуальный следующий шаг / Current next step
+
+2026-12-10: первая версия expense-tracker завершена, итоговая проверка 27 сценариев пройдена. Загрузка, long и EOF реализованы. Следующий блок — классы и ООП: поля, объекты, конструкторы и инкапсуляция. Развивать проект вместе с этими темами, не расширять первую версию бесконечно. / First release completed and verified. Next: OOP, fields, objects, constructors and encapsulation.
+
+Алгоритмические задачи и SQL сохраняются в общей программе. / Algorithm practice and SQL remain in the roadmap.
