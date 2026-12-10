@@ -153,3 +153,11 @@
 ## 2026-12-09 — Ревью / Review
 
 Результаты в REVIEW.md: воспроизведены переполнение int и исключение при EOF. Основной сценарий и обработка ошибки записи проверены во временной папке. Код не изменён; исправления предстоит разобрать отдельно. / See REVIEW.md for confirmed overflow and EOF issues. Normal flow and I/O-error recovery checked in isolation; code unchanged.
+
+## 2026-12-10 — Начало чтения файла / File reading started
+
+Добавлены loadExpenses и команда 7. Files.readString получает текст, отдельный Scanner читает первое число в loadBudget и выводит его. IOException обрабатывается. / Added file reading and command 7; a Scanner over the file text reads and prints the budget.
+
+Проверены корректное чтение бюджета и отсутствие файла во временной папке. Текущее состояние трекера не изменяется. Пустой и повреждённый файл ещё не защищены. / Checked valid budget reading and missing-file handling in isolation. No state restoration or malformed-file validation yet.
+
+**Дальше: после бюджета while(fileScanner.hasNextInt()), читать и выводить очередной расход. Этот шаг пока не реализован.** / **Next: read and print remaining expenses in a hasNextInt loop; not implemented.**

@@ -82,3 +82,9 @@ remainingBudget считает остаток, readBudget проверяет в�
 expenses.txt и practice.txt исключены из Git как локальные данные. Загрузка ещё не реализована: после перезапуска данные нужно будет прочитать из файла. **Следующий шаг — загрузка.** / Local data files are ignored. Loading is not implemented yet and is the next task.
 
 [Ревью кода от 9 декабря / Code review](REVIEW.md) — две подтверждённые ошибки: переполнение суммы и необработанный конец ввода. / Two confirmed issues: total overflow and unhandled EOF.
+
+## Чтение файла: текущий этап / File reading checkpoint
+
+10 декабря 2026: команда 7 вызывает loadExpenses, читает expenses.txt и выводит первое число как бюджет. Расходы из файла пока не читаются; money, sum, expenses и expenseCount в main не меняются. Неверный формат и пустой файл пока не обрабатываются. / December 10, 2026: command 7 reads and prints the saved budget only. In-memory state is not restored; malformed and empty files are not handled yet.
+
+Следующее упражнение — прочитать оставшиеся расходы через fileScanner.hasNextInt() и пока только вывести их. / Next: read and print remaining expenses using fileScanner.hasNextInt().
