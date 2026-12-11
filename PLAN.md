@@ -1,6 +1,6 @@
 # План обучения / Learning roadmap
 
-Обновлено / Updated: 2026-12-10.
+Обновлено / Updated: 2026-12-11.
 
 Цель: подготовиться к отбору на Java-стажировку Т‑Банка. Выполненный пункт означает, что тема отработана на базовых упражнениях, а не освоена безошибочно. / Goal: prepare for a Java internship selection. Completed items indicate basic practice, not mastery.
 
@@ -64,3 +64,11 @@ Kafka, Kubernetes, глубокая JVM и системный дизайн не 
 2026-12-10: первая версия expense-tracker завершена, итоговая проверка 27 сценариев пройдена. Загрузка, long и EOF реализованы. Следующий блок — классы и ООП: поля, объекты, конструкторы и инкапсуляция. Развивать проект вместе с этими темами, не расширять первую версию бесконечно. / First release completed and verified. Next: OOP, fields, objects, constructors and encapsulation.
 
 Алгоритмические задачи и SQL сохраняются в общей программе. / Algorithm practice and SQL remain in the roadmap.
+
+## Текущая практика / Current practice
+
+ООП: Expense, объекты, конструктор, this, методы объекта, private и геттеры отработаны на упражнениях. Дальше — проверка суммы в конструкторе через IllegalArgumentException и обработка в вызывающем коде. / Next: constructor validation and handling.
+
+Второй проект: [сокращатель ссылок](url_shortener/README.md), начат с Claude. Сейчас массивы, коды a1/a2 и статистика. Следующее проектное задание — команда 2: поиск кода, счётчик и вывод URL. Дальнейшие ступени: генератор, файл, Link, ArrayList/HashMap, затем Spring/HTTP и SQL. Spring-версию планируем после экзамена. / URL shortener stages follow the linked README; web version deferred until after the exam.
+
+Проектам выделяем часть занятий; алгоритмы, Java Core и SQL остаются основной подготовкой. / Projects support, rather than replace, core preparation.

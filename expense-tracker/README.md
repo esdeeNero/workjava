@@ -44,3 +44,15 @@ expenses.txt: первая строка — бюджет, остальные —
 Main.java — меню и методы; BudgetData.java — объект результата загрузки. / Main contains the menu and methods; BudgetData holds loaded data.
 
 Итоговая проверка 10 декабря 2026: 27 сценариев пройдены, включая ввод, удаление, лимит, файлы, long и EOF. / Final verification: 27 scenarios passed on December 10, 2026.
+
+## Учебное ООП рядом с проектом / Separate OOP practice
+
+Expense.java — сумма и описание, конструктор, printInfo, isAboveLimit, private-поля и геттеры. MainSecond.java — ввод двух объектов, их сумма и сравнение. Эти классы ещё не интегрированы в Main.java. / Separate OOP exercise, not integrated into the tracker.
+
+```sh
+cd expense-tracker
+javac -d out Expense.java MainSecond.java
+java -cp out MainSecond
+```
+
+Описание пока из одного слова; суммы не валидируются, сумма двух int в упражнении может переполниться. Следующий шаг — проверка конструктора. / One-word descriptions; amount validation pending; int addition can overflow in this exercise.

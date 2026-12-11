@@ -4,10 +4,11 @@
 
 ## Сейчас / Current status
 
-10 декабря 2026: первая консольная версия трекера завершена. Следующий учебный блок — ООП. / December 10, 2026: first console tracker completed. Next: OOP.
+11 декабря 2026: изучаем ООП — объекты, конструкторы, private и геттеры. Трекер v1 завершён; начат сокращатель ссылок. / December 11, 2026: practicing OOP; tracker v1 completed and URL shortener started.
 
 | Папка или файл | Что внутри / Contents |
 | --- | --- |
+| [url_shortener](url_shortener/) | Консольный сокращатель: добавление и статистика; поиск кода ещё впереди / URL shortener, lookup not implemented |
 | [expense-tracker](expense-tracker/) | Отдельный проект для IntelliJ: бюджет, расходы, удаление, сохранение и загрузка / Standalone console project |
 | [forwhilebreakcont.java](forwhilebreakcont.java) | Условия и циклы / Conditions and loops |
 | [arrays.java](arrays.java) | Массивы / Arrays |
@@ -30,3 +31,9 @@
 Упражнения запускаются отдельно, например java arrays.java. Многие блоки закомментированы: включать один выбранный блок и необходимые методы. Промежуточные попытки сохранены для истории. / Exercises run individually; enable one exercise and its required methods. Intermediate attempts are preserved.
 
 Локальные данные expenses.txt, результаты компиляции и настройки IDE исключены из Git. / Local data, build output and IDE metadata are ignored.
+
+## Практика ООП / OOP practice
+
+Expense.java и MainSecond.java в expense-tracker — отдельное упражнение, не замена рабочего трекера. Два расхода читаются с клавиатуры, выводятся, складываются и сравниваются через геттеры. / Separate exercise with two Expense objects, constructors, private fields and getters.
+
+Следующее задание: проверка amount > 0 в конструкторе с IllegalArgumentException. Пока не реализовано. / Next: constructor validation, not implemented yet.

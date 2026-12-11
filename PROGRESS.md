@@ -169,3 +169,11 @@
 Итоговая проверка: 27 сценариев пройдены. Проект перенесён в expense-tracker/ с отдельными инструкцией, скриптом запуска и конфигурацией IntelliJ. Пользовательские данные перенесены в ту же папку и исключены из Git. / Passed 27 scenarios; moved the app and ignored local data into a standalone project directory.
 
 **Дальше — ООП: классы, объекты, поля и конструкторы.** BudgetData — уже знакомый пример класса. / **Next: OOP fundamentals; BudgetData is the first example.**
+
+## 2026-12-11 — ООП и второй проект / OOP and second project
+
+Expense и MainSecond: создание двух объектов с вводом, конструктор и this, printInfo/isAboveLimit, private, геттеры, сумма и сравнение. Следующее упражнение — отклонение неположительной суммы в конструкторе, пока не сделано. / Practiced objects, constructors and encapsulation; constructor validation pending.
+
+С Claude начат url_shortener/UrlShortener.java: меню, 100 ссылок в массивах, коды a1/a2, статистика. Команда 2 — заглушка, переходы ещё не считаются. Дальше реализовать поиск по коду. / Started with Claude; code lookup remains a placeholder.
+
+Упражнения сохранены без реализации следующих заданий за ученика. / Saved learner code without implementing the next tasks.
