@@ -4,8 +4,12 @@ public class Expense {
     private String description;
 
 
+
     // создание расхода
     Expense(int amount, String description) {
+        if (amount <= 0){
+            throw new IllegalArgumentException("Сумма расхода должна быть больше нуля");
+        }
         this.amount = amount;
         this.description = description;
     }
