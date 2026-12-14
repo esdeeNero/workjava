@@ -177,3 +177,13 @@ Expense и MainSecond: создание двух объектов с вводо�
 С Claude начат url_shortener/UrlShortener.java: меню, 100 ссылок в массивах, коды a1/a2, статистика. Команда 2 — заглушка, переходы ещё не считаются. Дальше реализовать поиск по коду. / Started with Claude; code lookup remains a placeholder.
 
 Упражнения сохранены без реализации следующих заданий за ученика. / Saved learner code without implementing the next tasks.
+
+## 2026-12-14 — Проверка конструктора / Constructor validation
+
+Expense проверяет amount <= 0 до записи полей и выбрасывает IllegalArgumentException. MainSecond перехватывает ошибку вокруг создания объектов и выводит getMessage(). / Constructor validates before assignment; caller handles errors.
+
+Проверены 7 сценариев main: первый/второй дороже, равенство, нулевые и отрицательные суммы для каждого объекта. Отдельно проверены геттеры, независимость объектов, границы isAboveLimit и отклонение конструктором. / Seven execution scenarios plus targeted object checks passed.
+
+Конструктор не должен сам подавлять ошибку: иначе получится неправильно заполненный объект. / Do not suppress constructor validation failures inside the constructor.
+
+Дальше: проверка description на null, пустую строку и пробелы, затем инкапсуляция. Пока это не реализовано. Учебный MainSecond всё ещё складывает два int без защиты переполнения; это не относится к исправленной long-сумме основного трекера. / Next: description validation. MainSecond int addition still has an overflow limitation; the main tracker uses long.

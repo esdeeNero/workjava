@@ -55,4 +55,4 @@ javac -d out Expense.java MainSecond.java
 java -cp out MainSecond
 ```
 
-Описание пока из одного слова; суммы не валидируются, сумма двух int в упражнении может переполниться. Следующий шаг — проверка конструктора. / One-word descriptions; amount validation pending; int addition can overflow in this exercise.
+Описание пока из одного слова; конструктор отклоняет сумму <= 0; MainSecond выводит сообщение исключения. Сумма двух int в упражнении всё ещё может переполниться. / One-word descriptions; nonpositive amounts are rejected and handled in MainSecond. Int addition can still overflow in this exercise.

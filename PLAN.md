@@ -1,6 +1,6 @@
 # План обучения / Learning roadmap
 
-Обновлено / Updated: 2026-12-11.
+Обновлено / Updated: 2026-12-14.
 
 Цель: подготовиться к отбору на Java-стажировку Т‑Банка. Выполненный пункт означает, что тема отработана на базовых упражнениях, а не освоена безошибочно. / Goal: prepare for a Java internship selection. Completed items indicate basic practice, not mastery.
 
@@ -72,3 +72,5 @@ Kafka, Kubernetes, глубокая JVM и системный дизайн не 
 Второй проект: [сокращатель ссылок](url_shortener/README.md), начат с Claude. Сейчас массивы, коды a1/a2 и статистика. Следующее проектное задание — команда 2: поиск кода, счётчик и вывод URL. Дальнейшие ступени: генератор, файл, Link, ArrayList/HashMap, затем Spring/HTTP и SQL. Spring-версию планируем после экзамена. / URL shortener stages follow the linked README; web version deferred until after the exam.
 
 Проектам выделяем часть занятий; алгоритмы, Java Core и SQL остаются основной подготовкой. / Projects support, rather than replace, core preparation.
+
+2026-12-14: проверка положительности в Expense и catch в MainSecond готовы. Дальше — проверка описания (null, пустая строка и пробелы) и закрепление инкапсуляции. / Constructor validation completed; next: description validation and encapsulation practice.
