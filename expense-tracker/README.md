@@ -56,3 +56,5 @@ java -cp out MainSecond
 ```
 
 Описание пока из одного слова; конструктор отклоняет сумму <= 0; MainSecond выводит сообщение исключения. Сумма двух int в упражнении всё ещё может переполниться. / One-word descriptions; nonpositive amounts are rejected and handled in MainSecond. Int addition can still overflow in this exercise.
+
+2026-12-15: Expense отклоняет null, пустое и пробельное описание через IllegalArgumentException. Проверка выполняется до заполнения полей. / Expense now rejects null, empty and blank descriptions before field assignment.

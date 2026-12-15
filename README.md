@@ -4,7 +4,7 @@
 
 ## Сейчас / Current status
 
-14 декабря 2026: изучаем ООП — конструкторы, инкапсуляцию и проверку данных. Трекер v1 завершён; начат сокращатель ссылок. / December 14, 2026: practicing OOP and constructor validation; tracker v1 completed and URL shortener started.
+15 декабря 2026: закрепляем ООП — конструкторы, инкапсуляцию и проверку данных. Трекер v1 завершён; начат сокращатель ссылок. / December 15, 2026: practicing OOP and constructor validation; tracker v1 completed and URL shortener started.
 
 | Папка или файл | Что внутри / Contents |
 | --- | --- |
@@ -36,4 +36,4 @@
 
 Expense.java и MainSecond.java в expense-tracker — отдельное упражнение, не замена рабочего трекера. Два расхода читаются с клавиатуры, выводятся, складываются и сравниваются через геттеры. / Separate exercise with two Expense objects, constructors, private fields and getters.
 
-Конструктор Expense отклоняет неположительную сумму через IllegalArgumentException; MainSecond обрабатывает исключение. Следующее упражнение — защита описания от null и пустого текста. / Constructor validation and caller-side handling completed; description validation is next.
+Конструктор Expense отклоняет неположительную сумму через IllegalArgumentException; MainSecond обрабатывает исключение. Описание защищено от null, пустой строки и пробелов. Дальше — закрепление работы с объектами. / Constructor validates amounts and descriptions; next: object practice.

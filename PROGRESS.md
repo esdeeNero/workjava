@@ -187,3 +187,13 @@ Expense проверяет amount <= 0 до записи полей и выбр�
 Конструктор не должен сам подавлять ошибку: иначе получится неправильно заполненный объект. / Do not suppress constructor validation failures inside the constructor.
 
 Дальше: проверка description на null, пустую строку и пробелы, затем инкапсуляция. Пока это не реализовано. Учебный MainSecond всё ещё складывает два int без защиты переполнения; это не относится к исправленной long-сумме основного трекера. / Next: description validation. MainSecond int addition still has an overflow limitation; the main tracker uses long.
+
+## 2026-12-15 — Повторение ООП и описание / OOP recap and description validation
+
+Разобрали различие класса, объекта и конструктора, независимость полей объектов, методы объекта, private и геттер как написанный нами обычный метод чтения. / Reviewed classes, objects, constructors, instance data, private fields and getters.
+
+В конструкторе Expense проверены null и isBlank до присваивания полей. Порядок с || не вызывает метод у null. / Constructor checks null before isBlank, using short-circuit OR.
+
+Прямыми вызовами проверены три отказа: пустая строка, пробелы, null. Положительный случай и учебный MainSecond также прошли проверку. Временный проверочный код не добавлялся в учебные файлы. / Three rejection cases, a valid object and MainSecond passed isolated checks.
+
+Дальше: закрепить работу с объектами, затем массив Expense. Для самостоятельных задач давать условие без подсказок в примере ввода; код только по просьбе. / Next: objects and an Expense array; keep solutions learner-led.

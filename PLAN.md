@@ -1,6 +1,6 @@
 # План обучения / Learning roadmap
 
-Обновлено / Updated: 2026-12-14.
+Обновлено / Updated: 2026-12-15.
 
 Цель: подготовиться к отбору на Java-стажировку Т‑Банка. Выполненный пункт означает, что тема отработана на базовых упражнениях, а не освоена безошибочно. / Goal: prepare for a Java internship selection. Completed items indicate basic practice, not mastery.
 
@@ -74,3 +74,5 @@ Kafka, Kubernetes, глубокая JVM и системный дизайн не 
 Проектам выделяем часть занятий; алгоритмы, Java Core и SQL остаются основной подготовкой. / Projects support, rather than replace, core preparation.
 
 2026-12-14: проверка положительности в Expense и catch в MainSecond готовы. Дальше — проверка описания (null, пустая строка и пробелы) и закрепление инкапсуляции. / Constructor validation completed; next: description validation and encapsulation practice.
+
+2026-12-15: проверка описания в конструкторе выполнена. Повторены класс/объект, конструктор, поля, методы объекта и назначение геттеров. Далее — закрепить работу с объектами и перейти к массиву Expense. / Description validation completed; reviewed core OOP concepts. Next: object practice and Expense arrays.
