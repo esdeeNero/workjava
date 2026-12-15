@@ -3,8 +3,6 @@ import java.util.Scanner;
 void main() {
     //    Expense expense = new Expense(80, "Транспорт");;
     try {
-
-
         Scanner sc = new Scanner(System.in);
         int amount = sc.nextInt();
         String description = sc.next();

@@ -10,6 +10,9 @@ public class Expense {
         if (amount <= 0){
             throw new IllegalArgumentException("Сумма расхода должна быть больше нуля");
         }
+        if (description == null || description.isBlank()) {
+            throw new IllegalArgumentException("Описание расхода не должно быть пустым");
+        }
         this.amount = amount;
         this.description = description;
     }
