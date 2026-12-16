@@ -23,7 +23,27 @@ void main() {
                 System.out.println("Места больше нет");
             }
         } else if (choice == 2) {
-            System.out.println("Пока не реализовано");
+            if (linkCount == 0) {
+                System.out.println("Ссылок пока нет");
+            } else {
+                System.out.println("Введите код:");
+                String code = sc.next();
+                int index = -1;
+                // ищем код среди сохраненных
+                for (int i = 0; i < linkCount; i++) {
+                    if (codes[i].equals(code)) {
+                        index = i;
+                        break;
+                    }
+                }
+                if (index == -1) {
+                    System.out.println("Код не найден");
+                } else {
+                    // пока просто выводим ссылку, без браузера
+                    clicks[index]++;
+                    System.out.println(urls[index]);
+                }
+            }
         } else if (choice == 3) {
             if (linkCount == 0) {
                 System.out.println("Ссылок пока нет");
