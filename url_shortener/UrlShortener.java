@@ -12,9 +12,14 @@ void main() {
         printMenu();
         int choice = readInt(sc);
         if (choice == 1) {
-            if (linkCount < urls.length) {
-                System.out.println("Введите ссылку:");
-                urls[linkCount] = sc.next();
+            System.out.println("Введите ссылку:");
+            String url = sc.next();
+            int existingIndex = findIndex(urls, linkCount, url);
+            // повторную ссылку не добавляем
+            if (existingIndex != -1) {
+                System.out.println("Ссылка уже есть. Код: " + codes[existingIndex]);
+            } else if (linkCount < urls.length) {
+                urls[linkCount] = url;
                 String code = "a" + (linkCount + 1);
                 codes[linkCount] = code;
                 linkCount++;
@@ -28,14 +33,7 @@ void main() {
             } else {
                 System.out.println("Введите код:");
                 String code = sc.next();
-                int index = -1;
-                // ищем код среди сохраненных
-                for (int i = 0; i < linkCount; i++) {
-                    if (codes[i].equals(code)) {
-                        index = i;
-                        break;
-                    }
-                }
+                int index = findIndex(codes, linkCount, code);
                 if (index == -1) {
                     System.out.println("Код не найден");
                 } else {
@@ -77,4 +75,14 @@ int readInt(Scanner sc){
     }
     int number = sc.nextInt();
     return number;
+}
+
+// индекс первого совпадения
+int findIndex(String[] values, int count, String target) {
+    for (int i = 0; i < count; i++) {
+        if (values[i].equals(target)) {
+            return i;
+        }
+    }
+    return -1;
 }
