@@ -46,9 +46,23 @@ void main() {
             if (linkCount == 0) {
                 System.out.println("Ссылок пока нет");
             } else {
+                long totalClicks = 0;
+                int popularIndex = 0;
                 for (int i = 0; i < linkCount; i++) {
                     System.out.println((i + 1) + ") " + codes[i] + " -> "
                             + urls[i] + " (переходов: " + clicks[i] + ")");
+                    totalClicks += clicks[i];
+                    if (clicks[i] > clicks[popularIndex]) {
+                        popularIndex = i;
+                    }
+                }
+                // при равенстве оставляем первую ссылку
+                System.out.println("Всего переходов: " + totalClicks);
+                if (totalClicks == 0) {
+                    System.out.println("Переходов пока нет");
+                } else {
+                    System.out.println("Самая популярная: " + codes[popularIndex]
+                            + " -> " + urls[popularIndex]);
                 }
             }
         } else if (choice == 0) {
