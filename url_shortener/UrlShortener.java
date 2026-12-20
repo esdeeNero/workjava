@@ -65,6 +65,24 @@ void main() {
                             + " -> " + urls[popularIndex]);
                 }
             }
+        } else if (choice == 4) {
+            if (linkCount == 0) {
+                System.out.println("Ссылок пока нет");
+            } else {
+                System.out.println("Введите часть адреса:");
+                String query = sc.next();
+                boolean found = false;
+                // ищем только среди сохраненных ссылок
+                for (int i = 0; i < linkCount; i++) {
+                    if (urls[i].contains(query)) {
+                        System.out.println(codes[i] + " -> " + urls[i]);
+                        found = true;
+                    }
+                }
+                if (!found) {
+                    System.out.println("Совпадений нет");
+                }
+            }
         } else if (choice == 0) {
             break;
         } else {
@@ -75,7 +93,7 @@ void main() {
 // меню
 void printMenu(){
     System.out.println("0) Выход / 1) Сократить" +
-            " / 2) Открыть по коду / 3) Статистика");
+            " / 2) Открыть по коду / 3) Статистика / 4) Поиск ссылки");
 }
 
 // чтение целого числа
