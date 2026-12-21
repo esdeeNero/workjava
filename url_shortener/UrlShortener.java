@@ -83,6 +83,21 @@ void main() {
                     System.out.println("Совпадений нет");
                 }
             }
+        } else if (choice == 5) {
+            if (linkCount == 0) {
+                System.out.println("Ссылок пока нет");
+            } else {
+                System.out.println("Введите код:");
+                String code = sc.next();
+                int index = findIndex(codes, linkCount, code);
+                if (index == -1) {
+                    System.out.println("Код не найден");
+                } else {
+                    // просмотр статистики не считается переходом
+                    System.out.println("Ссылка: " + urls[index]);
+                    System.out.println("Переходов: " + clicks[index]);
+                }
+            }
         } else if (choice == 0) {
             break;
         } else {
@@ -93,7 +108,8 @@ void main() {
 // меню
 void printMenu(){
     System.out.println("0) Выход / 1) Сократить" +
-            " / 2) Открыть по коду / 3) Статистика / 4) Поиск ссылки");
+            " / 2) Открыть по коду / 3) Статистика / 4) Поиск ссылки" +
+            " / 5) Статистика по коду");
 }
 
 // чтение целого числа
