@@ -76,3 +76,7 @@ Kafka, Kubernetes, глубокая JVM и системный дизайн не 
 2026-12-14: проверка положительности в Expense и catch в MainSecond готовы. Дальше — проверка описания (null, пустая строка и пробелы) и закрепление инкапсуляции. / Constructor validation completed; next: description validation and encapsulation practice.
 
 2026-12-15: проверка описания в конструкторе выполнена. Повторены класс/объект, конструктор, поля, методы объекта и назначение геттеров. Далее — закрепить работу с объектами и перейти к массиву Expense. / Description validation completed; reviewed core OOP concepts. Next: object practice and Expense arrays.
+
+## Ближайшее упражнение / Next exercise
+
+Повторный ввод обоих Expense через while и try/catch готов. Вывод и сравнение выполняются после создания двух объектов. Далее — самостоятельно вынести ввод в метод readExpense(Scanner sc), возвращающий Expense. Метод пока не написан; массив объектов — после него. / Both expense inputs retry constructor validation failures. Next: extract an Expense-returning readExpense method, then practice object arrays.

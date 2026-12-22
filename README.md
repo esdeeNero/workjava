@@ -4,7 +4,7 @@
 
 ## Сейчас / Current status
 
-15 декабря 2026: закрепляем ООП — конструкторы, инкапсуляцию и проверку данных. Трекер v1 завершён; начат сокращатель ссылок. / December 15, 2026: practicing OOP and constructor validation; tracker v1 completed and URL shortener started.
+Закрепляем ООП: конструкторы, закрытые поля и повторный ввод после ошибки. Следующий шаг — метод readExpense, возвращающий объект. / Practicing OOP and retrying invalid expenses; next: an object-returning readExpense method.
 
 | Папка или файл | Что внутри / Contents |
 | --- | --- |
@@ -36,4 +36,4 @@
 
 Expense.java и MainSecond.java в expense-tracker — отдельное упражнение, не замена рабочего трекера. Два расхода читаются с клавиатуры, выводятся, складываются и сравниваются через геттеры. / Separate exercise with two Expense objects, constructors, private fields and getters.
 
-Конструктор Expense отклоняет неположительную сумму через IllegalArgumentException; MainSecond обрабатывает исключение. Описание защищено от null, пустой строки и пробелов. Дальше — закрепление работы с объектами. / Constructor validates amounts and descriptions; next: object practice.
+Конструктор Expense отклоняет неположительную сумму через IllegalArgumentException; MainSecond обрабатывает исключение. Описание защищено от null, пустой строки и пробелов. Для каждого расхода сделан отдельный цикл повторного ввода с try/catch: после ошибки конструктора можно попробовать снова. Следующий шаг — вынести повторяющийся код в readExpense(Scanner sc). / Constructor validates amounts and descriptions; both inputs retry validation failures. Next: extract readExpense(Scanner sc).

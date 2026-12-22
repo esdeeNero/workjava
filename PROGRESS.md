@@ -197,3 +197,13 @@ Expense проверяет amount <= 0 до записи полей и выбр�
 Прямыми вызовами проверены три отказа: пустая строка, пробелы, null. Положительный случай и учебный MainSecond также прошли проверку. Временный проверочный код не добавлялся в учебные файлы. / Three rejection cases, a valid object and MainSecond passed isolated checks.
 
 Дальше: закрепить работу с объектами, затем массив Expense. Для самостоятельных задач давать условие без подсказок в примере ввода; код только по просьбе. / Next: objects and an Expense array; keep solutions learner-led.
+
+## Повторный ввод объектов / Retrying object input
+
+Повторили конструктор, поля объекта, this, private, геттеры и переход в catch после throw. Эти темы ещё закрепляем на коде. / Reviewed constructors, instance fields, this, private, getters and exception flow; continued practice is needed.
+
+В MainSecond оба расхода вводятся в отдельных циклах с try/catch. При неположительной сумме конструктор отклоняет объект, ввод повторяется. После успешного создания break завершает цикл; сумма и сравнение идут после обоих циклов. / Both objects use retry loops; comparison runs only after successful creation.
+
+Проверены корректный ввод, ошибки в первом и втором расходе, несколько отказов подряд и равные суммы. Проверка касается целочисленного ввода: текст вместо суммы и переполнение int в учебной сумме пока не обработаны. / Verified valid input, retries for each expense, repeated failures and equal amounts. Non-integer input and int sum overflow remain limitations of this exercise.
+
+Следующее задание — readExpense(Scanner sc), возвращающий Expense; пока не реализовано. / Next: extract readExpense; not implemented yet.
