@@ -107,9 +107,15 @@ void main() {
 }
 // меню
 void printMenu(){
-    System.out.println("0) Выход / 1) Сократить" +
-            " / 2) Открыть по коду / 3) Статистика / 4) Поиск ссылки" +
-            " / 5) Статистика по коду");
+    System.out.println();
+    System.out.println("Сокращатель ссылок");
+    System.out.println("1) Сократить ссылку");
+    System.out.println("2) Открыть по коду");
+    System.out.println("3) Общая статистика");
+    System.out.println("4) Поиск ссылки");
+    System.out.println("5) Статистика по коду");
+    System.out.println("0) Выход");
+    System.out.print("Выберите команду: ");
 }
 
 // чтение целого числа
