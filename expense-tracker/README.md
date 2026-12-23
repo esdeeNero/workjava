@@ -45,16 +45,18 @@ Main.java — меню и методы; BudgetData.java — объект рез�
 
 Итоговая проверка 10 декабря 2026: 27 сценариев пройдены, включая ввод, удаление, лимит, файлы, long и EOF. / Final verification: 27 scenarios passed on December 10, 2026.
 
-## Учебное ООП рядом с проектом / Separate OOP practice
+## Отчёт за месяц / Monthly report
 
-Expense.java — сумма и описание, конструктор, printInfo, isAboveLimit, private-поля и геттеры. MainSecond.java — ввод двух объектов, их сумма и сравнение. Эти классы ещё не интегрированы в Main.java. / Separate OOP exercise, not integrated into the tracker.
+MainSecond.java — отдельная законченная консольная практика на массиве Expense. Вводится бюджет, количество расходов от 0 до 1000, затем сумма и описание каждого. Каждое значение вводится отдельной строкой, описание может содержать пробелы. / Standalone Expense-array report; enter each value on its own line.
 
 ```sh
 cd expense-tracker
-javac -d out Expense.java MainSecond.java
+javac -encoding UTF-8 -d out Expense.java MainSecond.java
 java -cp out MainSecond
 ```
 
-Описание пока из одного слова; конструктор отклоняет сумму <= 0; MainSecond выводит сообщение исключения. Сумма двух int в упражнении всё ещё может переполниться. / One-word descriptions; nonpositive amounts are rejected and handled in MainSecond. Int addition can still overflow in this exercise.
+Отчёт выводит список, общую сумму, остаток, превышение бюджета и самый дорогой расход. При одинаковой максимальной сумме выбирается первый. Общая сумма — long. Неверный ввод можно повторить; окончание ввода обрабатывается без стека ошибки. / Lists expenses, totals, balance and the first most expensive entry; validates input and handles EOF.
 
-2026-12-15: Expense отклоняет null, пустое и пробельное описание через IllegalArgumentException. Проверка выполняется до заполнения полей. / Expense now rejects null, empty and blank descriptions before field assignment.
+Это отчёт за один запуск: он не сохраняет данные. Для сохранения и загрузки используется основной Main.java. Expense хранит private-поля, проверяет сумму и описание в конструкторе и предоставляет геттеры. / Session-only report; use Main.java for persistence.
+
+Массив и readExpense начаты учеником. Завершение отчёта, обработка ввода и крайних случаев добавлены с помощью ИИ; эти части ещё предстоит разобрать. / Learner started the array and readExpense; AI assisted with report completion and input handling, pending walkthrough.

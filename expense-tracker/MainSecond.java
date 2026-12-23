@@ -1,42 +1,83 @@
+import java.util.NoSuchElementException;
 import java.util.Scanner;
 
-// два расхода: сумма и сравнение
+// отчет по расходам за месяц
 void main() {
     Scanner sc = new Scanner(System.in);
-    Expense expense;
-
-    // повторяем ввод первого расхода до успешного создания
-    System.out.println("Введите сумму и описание первого расхода:");
-    expense = readExpense(sc);
-
-    // повторяем ввод второго расхода до успешного создания
-    Expense secExpense;
-    System.out.println("Введите сумму и описание второго расхода:");
-    secExpense = readExpense(sc);
-
-    expense.printInfo();
-    secExpense.printInfo();
-    int sum = expense.getAmount() + secExpense.getAmount();
-    System.out.println("Общая сумма: " + sum);
-    if (expense.getAmount() < secExpense.getAmount()) {
-        System.out.println("Дороже: " + secExpense.getDescription());
-    } else if (expense.getAmount() == secExpense.getAmount()) {
-        System.out.println("Суммы равны");
-    } else {
-        System.out.println("Дороже: " + expense.getDescription());
+    try {
+        System.out.println("Бюджет на месяц в рублях:");
+        int budget = readInt(sc, 1, Integer.MAX_VALUE);
+        System.out.println("Количество расходов (от 0 до 1000):");
+        int count = readInt(sc, 0, 1000);
+        Expense[] expenses = new Expense[count];
+        for (int i = 0; i < expenses.length; i++) {
+            System.out.println("Расход " + (i + 1) + ":");
+            expenses[i] = readExpense(sc);
+        }
+        printReport(budget, expenses);
+    } catch (NoSuchElementException e) {
+        System.out.println("Ввод завершён. Отчёт не сформирован.");
     }
 }
 
-// ввод расхода с повторной попыткой
+// ввод одного расхода с проверкой конструктора
 Expense readExpense(Scanner sc) {
     while (true) {
+        System.out.println("Сумма в рублях:");
+        int amount = readInt(sc, 1, Integer.MAX_VALUE);
+        System.out.println("Описание:");
+        String description = sc.nextLine().strip();
         try {
-            int amount = sc.nextInt();
-            String description = sc.next();
-            Expense expense = new Expense(amount, description);
-            return expense;
+            return new Expense(amount, description);
         } catch (IllegalArgumentException e) {
             System.out.println(e.getMessage());
+            System.out.println("Введите расход заново.");
         }
+    }
+}
+
+// число читаем отдельной строкой
+int readInt(Scanner sc, int min, int max) {
+    while (true) {
+        String text = sc.nextLine().strip();
+        try {
+            int number = Integer.parseInt(text);
+            if (number >= min && number <= max) {
+                return number;
+            }
+            System.out.printf("Введите число от %d до %d:%n", min, max);
+        } catch (NumberFormatException e) {
+            System.out.println("Введите целое число:");
+        }
+    }
+}
+
+// итог месяца по всем объектам массива
+void printReport(int budget, Expense[] expenses) {
+    System.out.println();
+    System.out.println("Отчёт за месяц");
+    long total = 0;
+    Expense largest = null;
+    for (int i = 0; i < expenses.length; i++) {
+        System.out.print((i + 1) + ") ");
+        expenses[i].printInfo();
+        total += expenses[i].getAmount();
+        if (largest == null || expenses[i].getAmount() > largest.getAmount()) {
+            largest = expenses[i];
+        }
+    }
+    if (expenses.length == 0) {
+        System.out.println("Расходов пока нет");
+    }
+    System.out.println("Бюджет: " + budget + " руб.");
+    System.out.println("Общая сумма: " + total + " руб.");
+    long remaining = budget - total;
+    System.out.println("Остаток бюджета: " + remaining + " руб.");
+    if (remaining < 0) {
+        System.out.println("Бюджет превышен на " + (-remaining) + " руб.");
+    }
+    if (largest != null) {
+        System.out.println("Самый дорогой расход: " + largest.getDescription()
+                + " — " + largest.getAmount() + " руб.");
     }
 }

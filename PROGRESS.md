@@ -213,3 +213,9 @@ Expense проверяет amount <= 0 до записи полей и выбр�
 Ввод одного расхода вынесен в readExpense(Scanner sc). Внутри while и try/catch, успешный return expense завершает метод вместе с циклом. В main результаты двух вызовов сохраняются в отдельные переменные. / Extracted input and validation retries into an Expense-returning method, called twice from main.
 
 Проверены обычный ввод, ошибки первого и второго расходов, повторные отказы и равные суммы. Следующий шаг — массив Expense; пока не реализован. Ограничения на текстовый ввод и переполнение учебной int-суммы остаются. / Verified normal input, retries and equal amounts. Next: Expense arrays; existing non-integer input and int overflow limitations remain.
+
+## Месячный отчёт и формат занятий / Monthly report and learning format
+
+Ученик заполнил массив Expense через readExpense и вывел объекты отдельным циклом. По просьбе завершить проект ИИ убрал старое сравнение двух объектов и добавил отчёт, long-сумму, остаток, максимум, проверку ввода и описания с пробелами. Это готовая реализация, а не подтверждение самостоятельного освоения. / Learner implemented object-array input/output; AI completed reporting and validation at the learner's request.
+
+Следующий шаг — объяснить путь одного расхода от ввода до отчёта, затем самостоятельно добавить одну функцию. Новый формат: короткие занятия с полезным результатом и еженедельной самостоятельной проверкой. / Next: trace one expense and implement an independent change; use shorter outcome-focused sessions.

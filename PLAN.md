@@ -79,4 +79,10 @@ Kafka, Kubernetes, глубокая JVM и системный дизайн не 
 
 ## Ближайшее упражнение / Next exercise
 
-Метод readExpense(Scanner sc) готов: читает один расход, повторяет попытку после ошибки конструктора и возвращает Expense. В main два вызова, затем вывод и сравнение. Дальше — массив объектов Expense. / Extracted readExpense with validation retries and an Expense return value. Next: Expense arrays.
+Массив Expense и месячный отчёт готовы. Сначала разобрать readExpense, readInt и printReport; затем самостоятельно добавить одну небольшую функцию. Реализация с помощью ИИ не означает, что тема освоена. / Report completed with AI assistance; walkthrough and independent change come next.
+
+## Обновлённый формат занятий / Updated learning format
+
+Занятие 25–40 минут: короткое повторение, одна полезная функция, проверка и объяснение своими словами. В день с низкой энергией — 10 минут на одну маленькую задачу. Раз в неделю самостоятельная задача без подсказок и пересмотр нагрузки. Прогресс отмечаем по тому, что могу объяснить и изменить сам. / Short sessions with one useful outcome, a small minimum on low-energy days and weekly independent practice.
+
+На ближайшие три занятия сохраняем Java: разбираем отчёт, меняем его самостоятельно, затем подводим итог. Вопрос о Python и AI-инженерии решаем отдельно после обсуждения интересов и пробной задачи, без обещаний более лёгкого пути. / Three Java sessions before reviewing direction; a Python/AI trial remains optional and unstarted.
