@@ -14,7 +14,10 @@ void main() {
             System.out.println("Расход " + (i + 1) + ":");
             expenses[i] = readExpense(sc);
         }
+        System.out.println("Показать расходы строго выше суммы (0 — все расходы):");
+        int limit = readInt(sc, 0, Integer.MAX_VALUE);
         printReport(budget, expenses);
+        printAboveLimit(expenses, limit);
     } catch (NoSuchElementException e) {
         System.out.println("Ввод завершён. Отчёт не сформирован.");
     }
@@ -79,5 +82,24 @@ void printReport(int budget, Expense[] expenses) {
     if (largest != null) {
         System.out.println("Самый дорогой расход: " + largest.getDescription()
                 + " — " + largest.getAmount() + " руб.");
+    }
+}
+
+// крупные расходы по выбранному лимиту
+void printAboveLimit(Expense[] expenses, int limit) {
+    System.out.println("Расходы выше " + limit + " руб.:");
+    int count = 0;
+    long total = 0;
+    for (int i = 0; i < expenses.length; i++) {
+        if (expenses[i].isAboveLimit(limit)) {
+            expenses[i].printInfo();
+            count++;
+            total += expenses[i].getAmount();
+        }
+    }
+    if (count == 0) {
+        System.out.println("Таких расходов нет");
+    } else {
+        System.out.println("Найдено: " + count + ", сумма: " + total + " руб.");
     }
 }

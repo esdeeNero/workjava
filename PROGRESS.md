@@ -219,3 +219,9 @@ Expense проверяет amount <= 0 до записи полей и выбр�
 Ученик заполнил массив Expense через readExpense и вывел объекты отдельным циклом. По просьбе завершить проект ИИ убрал старое сравнение двух объектов и добавил отчёт, long-сумму, остаток, максимум, проверку ввода и описания с пробелами. Это готовая реализация, а не подтверждение самостоятельного освоения. / Learner implemented object-array input/output; AI completed reporting and validation at the learner's request.
 
 Следующий шаг — объяснить путь одного расхода от ввода до отчёта, затем самостоятельно добавить одну функцию. Новый формат: короткие занятия с полезным результатом и еженедельной самостоятельной проверкой. / Next: trace one expense and implement an independent change; use shorter outcome-focused sessions.
+
+## 2026-12-23 — Отчёт завершён / Report scope complete
+
+По просьбе ученика добавлен фильтр расходов строго выше лимита через isAboveLimit, количество и long-сумма выборки. Проверены 7 сценариев: совпадения, пустой массив, равенство лимиту, нулевой лимит, большие суммы, неверный ввод и EOF. Реализацию завершил ИИ; самостоятельное понимание не считаем подтверждённым. / AI completed filtering; seven scenarios passed, learner mastery still requires independent work.
+
+Обновлён календарный план до экзамена. Ближайшая тема — интерфейсы, затем коллекции, параллельно алгоритмы и SQL. / Updated preparation schedule; next: interfaces and collections alongside algorithms and SQL.

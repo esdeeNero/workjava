@@ -55,7 +55,7 @@ javac -encoding UTF-8 -d out Expense.java MainSecond.java
 java -cp out MainSecond
 ```
 
-Отчёт выводит список, общую сумму, остаток, превышение бюджета и самый дорогой расход. При одинаковой максимальной сумме выбирается первый. Общая сумма — long. Неверный ввод можно повторить; окончание ввода обрабатывается без стека ошибки. / Lists expenses, totals, balance and the first most expensive entry; validates input and handles EOF.
+После расходов задаётся лимит (0 — показать все). Отчёт выводит список, общую сумму, остаток, превышение бюджета, самый дорогой расход и выборку строго выше лимита с её количеством и суммой. При одинаковой максимальной сумме выбирается первый. Общая сумма — long. Неверный ввод можно повторить; окончание ввода обрабатывается без стека ошибки. / Lists expenses, totals, balance and the first most expensive entry; validates input and handles EOF.
 
 Это отчёт за один запуск: он не сохраняет данные. Для сохранения и загрузки используется основной Main.java. Expense хранит private-поля, проверяет сумму и описание в конструкторе и предоставляет геттеры. / Session-only report; use Main.java for persistence.
 
