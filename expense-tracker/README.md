@@ -51,7 +51,7 @@ MainSecond.java — отдельная законченная консольна
 
 ```sh
 cd expense-tracker
-javac -encoding UTF-8 -d out Expense.java MainSecond.java
+javac -encoding UTF-8 -d out HasAmount.java Expense.java MainSecond.java
 java -cp out MainSecond
 ```
 
@@ -60,3 +60,5 @@ java -cp out MainSecond
 Это отчёт за один запуск: он не сохраняет данные. Для сохранения и загрузки используется основной Main.java. Expense хранит private-поля, проверяет сумму и описание в конструкторе и предоставляет геттеры. / Session-only report; use Main.java for persistence.
 
 Массив и readExpense начаты учеником. Завершение отчёта, обработка ввода и крайних случаев добавлены с помощью ИИ; эти части ещё предстоит разобрать. / Learner started the array and readExpense; AI assisted with report completion and input handling, pending walkthrough.
+
+HasAmount.java задаёт контракт int getAmount(); Expense реализует его через public getAmount(). Интерфейс не хранит сумму и не печатает её. / HasAmount declares the amount contract, implemented by Expense.

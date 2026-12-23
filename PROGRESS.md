@@ -225,3 +225,9 @@ Expense проверяет amount <= 0 до записи полей и выбр�
 По просьбе ученика добавлен фильтр расходов строго выше лимита через isAboveLimit, количество и long-сумма выборки. Проверены 7 сценариев: совпадения, пустой массив, равенство лимиту, нулевой лимит, большие суммы, неверный ввод и EOF. Реализацию завершил ИИ; самостоятельное понимание не считаем подтверждённым. / AI completed filtering; seven scenarios passed, learner mastery still requires independent work.
 
 Обновлён календарный план до экзамена. Ближайшая тема — интерфейсы, затем коллекции, параллельно алгоритмы и SQL. / Updated preparation schedule; next: interfaces and collections alongside algorithms and SQL.
+
+## Первый интерфейс / First interface
+
+Разобрали объявление метода без тела, отличие интерфейса от хранения и вывода данных, implements и public-реализацию. Созданы HasAmount и Expense implements HasAmount. Проверено обращение к Expense через тип HasAmount и сборка отчёта. / Introduced interface declarations, implements and public implementations; verified the interface contract and report compilation.
+
+Дальше — общий метод с параметром HasAmount; требуется самостоятельное закрепление полиморфизма. / Next: a common method accepting HasAmount, followed by independent practice.

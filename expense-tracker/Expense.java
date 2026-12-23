@@ -1,5 +1,5 @@
 
-public class Expense {
+public class Expense implements HasAmount {
     private int amount;
     private String description;
 
@@ -31,7 +31,7 @@ public class Expense {
         }
     }
     // получить сумму
-    int getAmount() {
+    public int getAmount() {
         return amount;
     }
     // получить описание
