@@ -79,4 +79,4 @@ Kafka, Kubernetes, глубокая JVM и системный дизайн не 
 
 ## Ближайшее упражнение / Next exercise
 
-Повторный ввод обоих Expense через while и try/catch готов. Вывод и сравнение выполняются после создания двух объектов. Далее — самостоятельно вынести ввод в метод readExpense(Scanner sc), возвращающий Expense. Метод пока не написан; массив объектов — после него. / Both expense inputs retry constructor validation failures. Next: extract an Expense-returning readExpense method, then practice object arrays.
+Метод readExpense(Scanner sc) готов: читает один расход, повторяет попытку после ошибки конструктора и возвращает Expense. В main два вызова, затем вывод и сравнение. Дальше — массив объектов Expense. / Extracted readExpense with validation retries and an Expense return value. Next: Expense arrays.

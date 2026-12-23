@@ -6,31 +6,14 @@ void main() {
     Expense expense;
 
     // повторяем ввод первого расхода до успешного создания
-    while (true) {
-        try {
-            System.out.println("Введите сумму и описание первого расхода:");
-            int amount = sc.nextInt();
-            String description = sc.next();
-            expense = new Expense(amount, description);
-            break;
-        } catch (IllegalArgumentException e) {
-            System.out.println(e.getMessage());
-        }
-    }
+    System.out.println("Введите сумму и описание первого расхода:");
+    expense = readExpense(sc);
 
     // повторяем ввод второго расхода до успешного создания
     Expense secExpense;
-    while (true) {
-        try {
-            System.out.println("Введите сумму и описание второго расхода:");
-            int secAmount = sc.nextInt();
-            String secDescription = sc.next();
-            secExpense = new Expense(secAmount, secDescription);
-            break;
-        } catch (IllegalArgumentException e) {
-            System.out.println(e.getMessage());
-        }
-    }
+    System.out.println("Введите сумму и описание второго расхода:");
+    secExpense = readExpense(sc);
+
     expense.printInfo();
     secExpense.printInfo();
     int sum = expense.getAmount() + secExpense.getAmount();
@@ -41,5 +24,19 @@ void main() {
         System.out.println("Суммы равны");
     } else {
         System.out.println("Дороже: " + expense.getDescription());
+    }
+}
+
+// ввод расхода с повторной попыткой
+Expense readExpense(Scanner sc) {
+    while (true) {
+        try {
+            int amount = sc.nextInt();
+            String description = sc.next();
+            Expense expense = new Expense(amount, description);
+            return expense;
+        } catch (IllegalArgumentException e) {
+            System.out.println(e.getMessage());
+        }
     }
 }

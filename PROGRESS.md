@@ -207,3 +207,9 @@ Expense проверяет amount <= 0 до записи полей и выбр�
 Проверены корректный ввод, ошибки в первом и втором расходе, несколько отказов подряд и равные суммы. Проверка касается целочисленного ввода: текст вместо суммы и переполнение int в учебной сумме пока не обработаны. / Verified valid input, retries for each expense, repeated failures and equal amounts. Non-integer input and int sum overflow remain limitations of this exercise.
 
 Следующее задание — readExpense(Scanner sc), возвращающий Expense; пока не реализовано. / Next: extract readExpense; not implemented yet.
+
+## Метод возвращает объект / Returning an object
+
+Ввод одного расхода вынесен в readExpense(Scanner sc). Внутри while и try/catch, успешный return expense завершает метод вместе с циклом. В main результаты двух вызовов сохраняются в отдельные переменные. / Extracted input and validation retries into an Expense-returning method, called twice from main.
+
+Проверены обычный ввод, ошибки первого и второго расходов, повторные отказы и равные суммы. Следующий шаг — массив Expense; пока не реализован. Ограничения на текстовый ввод и переполнение учебной int-суммы остаются. / Verified normal input, retries and equal amounts. Next: Expense arrays; existing non-integer input and int overflow limitations remain.
