@@ -51,7 +51,7 @@ MainSecond.java — отдельная законченная консольна
 
 ```sh
 cd expense-tracker
-javac -encoding UTF-8 -d out HasAmount.java Expense.java MainSecond.java
+javac -encoding UTF-8 -d out HasAmount.java Expense.java Income.java MainSecond.java
 java -cp out MainSecond
 ```
 
@@ -62,3 +62,5 @@ java -cp out MainSecond
 Массив и readExpense начаты учеником. Завершение отчёта, обработка ввода и крайних случаев добавлены с помощью ИИ; эти части ещё предстоит разобрать. / Learner started the array and readExpense; AI assisted with report completion and input handling, pending walkthrough.
 
 HasAmount.java задаёт контракт int getAmount(); Expense реализует его через public getAmount(). Интерфейс не хранит сумму и не печатает её. / HasAmount declares the amount contract, implemented by Expense.
+
+Income.java тоже реализует HasAmount. Перед бюджетом вводится положительная сумма дохода; пока она хранится отдельно и не меняет бюджет отчёта. Общий printAmount(HasAmount item) написан, но ещё не вызывается в main — это следующее упражнение. / Income implements the same interface; its input is separate from the report budget. Calling the common method from main remains the next exercise.

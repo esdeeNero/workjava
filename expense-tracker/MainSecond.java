@@ -5,6 +5,10 @@ import java.util.Scanner;
 void main() {
     Scanner sc = new Scanner(System.in);
     try {
+        System.out.println("Введите сумму дохода:");
+        int incomeAmount = readInt(sc, 1, Integer.MAX_VALUE);
+        Income income = new Income(incomeAmount);
+
         System.out.println("Бюджет на месяц в рублях:");
         int budget = readInt(sc, 1, Integer.MAX_VALUE);
         System.out.println("Количество расходов (от 0 до 1000):");
@@ -102,4 +106,9 @@ void printAboveLimit(Expense[] expenses, int limit) {
     } else {
         System.out.println("Найдено: " + count + ", сумма: " + total + " руб.");
     }
+}
+
+// сумма любого объекта с договором HasAmount
+void printAmount(HasAmount item) {
+    System.out.println("Сумма: " + item.getAmount());
 }

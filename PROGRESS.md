@@ -231,3 +231,9 @@ Expense проверяет amount <= 0 до записи полей и выбр�
 Разобрали объявление метода без тела, отличие интерфейса от хранения и вывода данных, implements и public-реализацию. Созданы HasAmount и Expense implements HasAmount. Проверено обращение к Expense через тип HasAmount и сборка отчёта. / Introduced interface declarations, implements and public implementations; verified the interface contract and report compilation.
 
 Дальше — общий метод с параметром HasAmount; требуется самостоятельное закрепление полиморфизма. / Next: a common method accepting HasAmount, followed by independent practice.
+
+## Два класса с общим интерфейсом / Two implementations
+
+Добавлен Income с private amount, конструктором и public getAmount. Ввод перенесён из полей Income в main: рекурсивное создание объектов убрано, используется существующий readInt. Метод printAmount(HasAmount item) готов; вызовы из main остаются самостоятельным заданием. / Added Income and moved input into main; common-method calls remain learner practice.
+
+Проверены сборка, доступ к суммам обоих классов через HasAmount и запуск отчёта с вводом дохода. Сумма дохода пока не используется в расчёте бюджета. / Verified compilation, both interface implementations and report execution; income is not integrated into budget calculations.

@@ -102,3 +102,5 @@ Kafka, Kubernetes, глубокая JVM и системный дизайн не 
 - 1–4 февраля: повторение основ языка; дальнейшие интервью по приглашению.
 
 Месячный отчёт завершён, новые функции откладываем. Первый интерфейс HasAmount подключён к Expense, getAmount сделан public. Следующий шаг — применить тип HasAmount в общем методе, объяснить пользу договора, затем перейти к ArrayList. Полиморфизм ещё не закреплён. / First interface implemented; next: use its type in a common method, then ArrayList.
+
+Текущая практика интерфейсов: Income и Expense реализуют HasAmount. В main добавлены ввод и создание Income; printAmount принимает HasAmount. Следующее действие ученика — вызвать printAmount для income, затем для расхода из массива. Вызовы пока не добавлены. / Next: call the common method for both object types.
