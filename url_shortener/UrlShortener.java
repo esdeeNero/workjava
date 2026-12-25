@@ -1,3 +1,5 @@
+import java.net.URI;
+import java.net.URISyntaxException;
 import java.util.Scanner;
 
 // консольный сокращатель ссылок
@@ -13,7 +15,7 @@ void main() {
         int choice = readInt(sc);
         if (choice == 1) {
             System.out.println("Введите ссылку:");
-            String url = sc.next();
+            String url = readUrl(sc);
             int existingIndex = findIndex(urls, linkCount, url);
             // повторную ссылку не добавляем
             if (existingIndex != -1) {
@@ -139,4 +141,26 @@ int findIndex(String[] values, int count, String target) {
         }
     }
     return -1;
+}
+
+// проверяем адрес перед добавлением
+String readUrl(Scanner sc) {
+    while (true) {
+        String url = sc.next();
+        try {
+            URI address = new URI(url);
+            String scheme = address.getScheme();
+            boolean webAddress = "http".equalsIgnoreCase(scheme)
+                    || "https".equalsIgnoreCase(scheme);
+            int port = address.getPort();
+            if (webAddress && address.getHost() != null
+                    && address.getRawUserInfo() == null
+                    && (port == -1 || port >= 1 && port <= 65535)) {
+                return url;
+            }
+        } catch (URISyntaxException e) {
+            // неверный адрес не сохраняем
+        }
+        System.out.println("Введите корректную ссылку с http:// или https:// без логина и пароля:");
+    }
 }
