@@ -10,101 +10,105 @@ void main() {
     String[] codes = new String[100];
     int[] clicks = new int[100];
 
-    while (true) {
-        printMenu();
-        int choice = readInt(sc);
-        if (choice == 1) {
-            System.out.println("Введите ссылку:");
-            String url = readUrl(sc);
-            int existingIndex = findIndex(urls, linkCount, url);
-            // повторную ссылку не добавляем
-            if (existingIndex != -1) {
-                System.out.println("Ссылка уже есть. Код: " + codes[existingIndex]);
-            } else if (linkCount < urls.length) {
-                urls[linkCount] = url;
-                String code = "a" + (linkCount + 1);
-                codes[linkCount] = code;
-                linkCount++;
-                System.out.println("Код: " + code);
-            } else {
-                System.out.println("Места больше нет");
-            }
-        } else if (choice == 2) {
-            if (linkCount == 0) {
-                System.out.println("Ссылок пока нет");
-            } else {
-                System.out.println("Введите код:");
-                String code = sc.next();
-                int index = findIndex(codes, linkCount, code);
-                if (index == -1) {
-                    System.out.println("Код не найден");
+    try {
+        while (true) {
+            printMenu();
+            int choice = readInt(sc);
+            if (choice == 1) {
+                System.out.println("Введите ссылку:");
+                String url = readUrl(sc);
+                int existingIndex = findIndex(urls, linkCount, url);
+                // повторную ссылку не добавляем
+                if (existingIndex != -1) {
+                    System.out.println("Ссылка уже есть. Код: " + codes[existingIndex]);
+                } else if (linkCount < urls.length) {
+                    urls[linkCount] = url;
+                    String code = "a" + (linkCount + 1);
+                    codes[linkCount] = code;
+                    linkCount++;
+                    System.out.println("Код: " + code);
                 } else {
-                    // пока просто выводим ссылку, без браузера
-                    clicks[index]++;
-                    System.out.println(urls[index]);
+                    System.out.println("Места больше нет");
                 }
-            }
-        } else if (choice == 3) {
-            if (linkCount == 0) {
-                System.out.println("Ссылок пока нет");
-            } else {
-                long totalClicks = 0;
-                int popularIndex = 0;
-                for (int i = 0; i < linkCount; i++) {
-                    System.out.println((i + 1) + ") " + codes[i] + " -> "
-                            + urls[i] + " (переходов: " + clicks[i] + ")");
-                    totalClicks += clicks[i];
-                    if (clicks[i] > clicks[popularIndex]) {
-                        popularIndex = i;
+            } else if (choice == 2) {
+                if (linkCount == 0) {
+                    System.out.println("Ссылок пока нет");
+                } else {
+                    System.out.println("Введите код:");
+                    String code = sc.next();
+                    int index = findIndex(codes, linkCount, code);
+                    if (index == -1) {
+                        System.out.println("Код не найден");
+                    } else {
+                        // пока просто выводим ссылку, без браузера
+                        clicks[index]++;
+                        System.out.println(urls[index]);
                     }
                 }
-                // при равенстве оставляем первую ссылку
-                System.out.println("Всего переходов: " + totalClicks);
-                if (totalClicks == 0) {
-                    System.out.println("Переходов пока нет");
+            } else if (choice == 3) {
+                if (linkCount == 0) {
+                    System.out.println("Ссылок пока нет");
                 } else {
-                    System.out.println("Самая популярная: " + codes[popularIndex]
-                            + " -> " + urls[popularIndex]);
-                }
-            }
-        } else if (choice == 4) {
-            if (linkCount == 0) {
-                System.out.println("Ссылок пока нет");
-            } else {
-                System.out.println("Введите часть адреса:");
-                String query = sc.next();
-                boolean found = false;
-                // ищем только среди сохраненных ссылок
-                for (int i = 0; i < linkCount; i++) {
-                    if (urls[i].contains(query)) {
-                        System.out.println(codes[i] + " -> " + urls[i]);
-                        found = true;
+                    long totalClicks = 0;
+                    int popularIndex = 0;
+                    for (int i = 0; i < linkCount; i++) {
+                        System.out.println((i + 1) + ") " + codes[i] + " -> "
+                                + urls[i] + " (переходов: " + clicks[i] + ")");
+                        totalClicks += clicks[i];
+                        if (clicks[i] > clicks[popularIndex]) {
+                            popularIndex = i;
+                        }
+                    }
+                    // при равенстве оставляем первую ссылку
+                    System.out.println("Всего переходов: " + totalClicks);
+                    if (totalClicks == 0) {
+                        System.out.println("Переходов пока нет");
+                    } else {
+                        System.out.println("Самая популярная: " + codes[popularIndex]
+                                + " -> " + urls[popularIndex]);
                     }
                 }
-                if (!found) {
-                    System.out.println("Совпадений нет");
-                }
-            }
-        } else if (choice == 5) {
-            if (linkCount == 0) {
-                System.out.println("Ссылок пока нет");
-            } else {
-                System.out.println("Введите код:");
-                String code = sc.next();
-                int index = findIndex(codes, linkCount, code);
-                if (index == -1) {
-                    System.out.println("Код не найден");
+            } else if (choice == 4) {
+                if (linkCount == 0) {
+                    System.out.println("Ссылок пока нет");
                 } else {
-                    // просмотр статистики не считается переходом
-                    System.out.println("Ссылка: " + urls[index]);
-                    System.out.println("Переходов: " + clicks[index]);
+                    System.out.println("Введите часть адреса:");
+                    String query = sc.next();
+                    boolean found = false;
+                    // ищем только среди сохраненных ссылок
+                    for (int i = 0; i < linkCount; i++) {
+                        if (urls[i].contains(query)) {
+                            System.out.println(codes[i] + " -> " + urls[i]);
+                            found = true;
+                        }
+                    }
+                    if (!found) {
+                        System.out.println("Совпадений нет");
+                    }
                 }
+            } else if (choice == 5) {
+                if (linkCount == 0) {
+                    System.out.println("Ссылок пока нет");
+                } else {
+                    System.out.println("Введите код:");
+                    String code = sc.next();
+                    int index = findIndex(codes, linkCount, code);
+                    if (index == -1) {
+                        System.out.println("Код не найден");
+                    } else {
+                        // просмотр статистики не считается переходом
+                        System.out.println("Ссылка: " + urls[index]);
+                        System.out.println("Переходов: " + clicks[index]);
+                    }
+                }
+            } else if (choice == 0) {
+                break;
+            } else {
+                System.out.println("Неизвестная команда");
             }
-        } else if (choice == 0) {
-            break;
-        } else {
-            System.out.println("Неизвестная команда");
         }
+    } catch (java.util.NoSuchElementException e) {
+        System.out.println("Ввод завершён. Ссылки хранятся только до закрытия программы.");
     }
 }
 // меню
