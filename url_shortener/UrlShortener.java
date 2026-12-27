@@ -101,6 +101,29 @@ void main() {
                         System.out.println("Переходов: " + clicks[index]);
                     }
                 }
+            } else if (choice == 6) {
+                if (linkCount == 0) {
+                    System.out.println("Ссылок пока нет");
+                } else {
+                    System.out.println("Введите код:");
+                    String code = sc.next();
+                    int index = findIndex(codes, linkCount, code);
+                    if (index == -1) {
+                        System.out.println("Код не найден");
+                    } else {
+                        System.out.println("Текущая ссылка: " + urls[index]);
+                        System.out.println("Введите новый адрес:");
+                        String url = readUrl(sc);
+                        int existingIndex = findIndex(urls, linkCount, url);
+                        if (existingIndex != -1 && existingIndex != index) {
+                            System.out.println("Адрес уже сохранён с кодом: " + codes[existingIndex]);
+                        } else {
+                            // меняем только адрес, код и переходы оставляем
+                            urls[index] = url;
+                            System.out.println("Ссылка обновлена. Код: " + codes[index]);
+                        }
+                    }
+                }
             } else if (choice == 0) {
                 break;
             } else {
@@ -120,6 +143,7 @@ void printMenu(){
     System.out.println("3) Общая статистика");
     System.out.println("4) Поиск ссылки");
     System.out.println("5) Статистика по коду");
+    System.out.println("6) Изменить адрес по коду");
     System.out.println("0) Выход");
     System.out.print("Выберите команду: ");
 }
