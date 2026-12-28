@@ -6,6 +6,7 @@ import java.util.Scanner;
 void main() {
     Scanner sc = new Scanner(System.in);
     int linkCount = 0;
+    long nextCode = 1;
     String[] urls = new String[100];
     String[] codes = new String[100];
     int[] clicks = new int[100];
@@ -23,7 +24,8 @@ void main() {
                     System.out.println("Ссылка уже есть. Код: " + codes[existingIndex]);
                 } else if (linkCount < urls.length) {
                     urls[linkCount] = url;
-                    String code = "a" + (linkCount + 1);
+                    String code = "a" + nextCode;
+                    nextCode++;
                     codes[linkCount] = code;
                     linkCount++;
                     System.out.println("Код: " + code);
@@ -124,6 +126,29 @@ void main() {
                         }
                     }
                 }
+            } else if (choice == 7) {
+                if (linkCount == 0) {
+                    System.out.println("Ссылок пока нет");
+                } else {
+                    System.out.println("Введите код для удаления:");
+                    String code = sc.next();
+                    int index = findIndex(codes, linkCount, code);
+                    if (index == -1) {
+                        System.out.println("Код не найден");
+                    } else {
+                        // сдвигаем адреса, коды и переходы вместе
+                        for (int i = index; i < linkCount - 1; i++) {
+                            urls[i] = urls[i + 1];
+                            codes[i] = codes[i + 1];
+                            clicks[i] = clicks[i + 1];
+                        }
+                        linkCount--;
+                        urls[linkCount] = null;
+                        codes[linkCount] = null;
+                        clicks[linkCount] = 0;
+                        System.out.println("Ссылка удалена. Код: " + code);
+                    }
+                }
             } else if (choice == 0) {
                 break;
             } else {
@@ -144,6 +169,7 @@ void printMenu(){
     System.out.println("4) Поиск ссылки");
     System.out.println("5) Статистика по коду");
     System.out.println("6) Изменить адрес по коду");
+    System.out.println("7) Удалить ссылку по коду");
     System.out.println("0) Выход");
     System.out.print("Выберите команду: ");
 }
