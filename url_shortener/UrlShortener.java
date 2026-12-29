@@ -149,6 +149,24 @@ void main() {
                         System.out.println("Ссылка удалена. Код: " + code);
                     }
                 }
+            } else if (choice == 8) {
+                if (linkCount == 0) {
+                    System.out.println("Ссылок пока нет");
+                } else {
+                    int count = 0;
+                    // просмотр списка не увеличивает переходы
+                    for (int i = 0; i < linkCount; i++) {
+                        if (clicks[i] == 0) {
+                            count++;
+                            System.out.println(count + ") " + codes[i] + " -> " + urls[i]);
+                        }
+                    }
+                    if (count == 0) {
+                        System.out.println("По всем ссылкам уже были переходы");
+                    } else {
+                        System.out.println("Без переходов: " + count);
+                    }
+                }
             } else if (choice == 0) {
                 break;
             } else {
@@ -170,6 +188,7 @@ void printMenu(){
     System.out.println("5) Статистика по коду");
     System.out.println("6) Изменить адрес по коду");
     System.out.println("7) Удалить ссылку по коду");
+    System.out.println("8) Ссылки без переходов");
     System.out.println("0) Выход");
     System.out.print("Выберите команду: ");
 }
