@@ -48,19 +48,27 @@ void main() {
                     }
                 }
             } else if (choice == 3) {
+                System.out.println("Сохранено ссылок: " + linkCount + " из " + urls.length);
+                System.out.println("Свободных мест: " + (urls.length - linkCount));
                 if (linkCount == 0) {
                     System.out.println("Ссылок пока нет");
                 } else {
                     long totalClicks = 0;
+                    int visitedCount = 0;
                     int popularIndex = 0;
                     for (int i = 0; i < linkCount; i++) {
                         System.out.println((i + 1) + ") " + codes[i] + " -> "
                                 + urls[i] + " (переходов: " + clicks[i] + ")");
                         totalClicks += clicks[i];
+                        if (clicks[i] > 0) {
+                            visitedCount++;
+                        }
                         if (clicks[i] > clicks[popularIndex]) {
                             popularIndex = i;
                         }
                     }
+                    System.out.println("Ссылок с переходами: " + visitedCount);
+                    System.out.println("Ссылок без переходов: " + (linkCount - visitedCount));
                     // при равенстве оставляем первую ссылку
                     System.out.println("Всего переходов: " + totalClicks);
                     if (totalClicks == 0) {
