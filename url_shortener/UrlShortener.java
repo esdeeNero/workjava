@@ -55,16 +55,22 @@ void main() {
                 } else {
                     System.out.println("Введите часть адреса:");
                     String query = sc.next();
-                    boolean found = false;
-                    // ищем только среди сохраненных ссылок
+                    int matchCount = 0;
+                    long matchedClicks = 0;
+                    // поиск не меняет счетчики переходов
                     for (int i = 0; i < linkCount; i++) {
                         if (urls[i].contains(query)) {
-                            System.out.println(codes[i] + " -> " + urls[i]);
-                            found = true;
+                            System.out.println(codes[i] + " -> " + urls[i]
+                                    + " (переходов: " + clicks[i] + ")");
+                            matchCount++;
+                            matchedClicks += clicks[i];
                         }
                     }
-                    if (!found) {
+                    if (matchCount == 0) {
                         System.out.println("Совпадений нет");
+                    } else {
+                        System.out.println("Найдено ссылок: " + matchCount);
+                        System.out.println("Переходов по найденным ссылкам: " + matchedClicks);
                     }
                 }
             } else if (choice == 5) {
