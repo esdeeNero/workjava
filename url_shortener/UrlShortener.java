@@ -9,7 +9,7 @@ void main() {
     long nextCode = 1;
     String[] urls = new String[100];
     String[] codes = new String[100];
-    int[] clicks = new int[100];
+    long[] clicks = new long[100];
 
     try {
         while (true) {
@@ -218,7 +218,7 @@ String readUrl(Scanner sc) {
 }
 
 // общая статистика сохраненных ссылок
-void printStatistics(String[] urls, String[] codes, int[] clicks, int linkCount) {
+void printStatistics(String[] urls, String[] codes, long[] clicks, int linkCount) {
     System.out.println("Сохранено ссылок: " + linkCount + " из " + urls.length);
     System.out.println("Свободных мест: " + (urls.length - linkCount));
     if (linkCount == 0) {
