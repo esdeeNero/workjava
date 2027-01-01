@@ -248,6 +248,10 @@ void printStatistics(String[] urls, String[] codes, long[] clicks, int linkCount
         System.out.println("Ссылок без переходов: " + (linkCount - visitedCount));
         // при равенстве оставляем первую ссылку
         System.out.println("Всего переходов: " + totalClicks);
+        double averageClicks = (double) totalClicks / linkCount;
+        double usedPercent = 100.0 * visitedCount / linkCount;
+        System.out.printf(java.util.Locale.ROOT, "В среднем переходов на ссылку: %.2f%n", averageClicks);
+        System.out.printf(java.util.Locale.ROOT, "Доля ссылок с переходами: %.1f%%%n", usedPercent);
         if (totalClicks == 0) {
             System.out.println("Переходов пока нет");
         } else {
