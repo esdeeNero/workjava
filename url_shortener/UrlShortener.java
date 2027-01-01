@@ -60,9 +60,9 @@ void main() {
                     // поиск не меняет счетчики переходов
                     for (int i = 0; i < linkCount; i++) {
                         if (urls[i].contains(query)) {
-                            System.out.println(codes[i] + " -> " + urls[i]
-                                    + " (переходов: " + clicks[i] + ")");
                             matchCount++;
+                            System.out.println(matchCount + ") " + codes[i] + " -> " + urls[i]
+                                    + " (переходов: " + clicks[i] + ")");
                             matchedClicks += clicks[i];
                         }
                     }
