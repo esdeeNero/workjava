@@ -99,8 +99,12 @@ void main() {
                         System.out.println("Код не найден");
                     } else {
                         System.out.println("Текущая ссылка: " + urls[index]);
-                        System.out.println("Введите новый адрес:");
-                        String url = readUrl(sc);
+                        System.out.println("Введите новый адрес или 0 для отмены:");
+                        String url = readUrl(sc, true);
+                        if (url == null) {
+                            System.out.println("Изменение отменено");
+                            continue;
+                        }
                         int existingIndex = findIndex(urls, linkCount, url);
                         if (existingIndex != -1 && existingIndex != index) {
                             System.out.println("Адрес уже сохранён с кодом: " + codes[existingIndex]);
@@ -203,8 +207,16 @@ int findIndex(String[] values, int count, String target) {
 
 // проверяем адрес перед добавлением
 String readUrl(Scanner sc) {
+    return readUrl(sc, false);
+}
+
+// отмена доступна только при редактировании
+String readUrl(Scanner sc, boolean allowCancel) {
     while (true) {
         String url = sc.next();
+        if (allowCancel && url.equals("0")) {
+            return null;
+        }
         try {
             URI address = new URI(url);
             String scheme = address.getScheme();
